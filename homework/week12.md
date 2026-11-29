@@ -62,7 +62,7 @@ $\blacksquare$
 
 取 $K=\mathbb{Q}\left(2^{1/n}\right)$, 即由多项式 $x^n-2$ 的一个根 $\theta=2^{1/n}$ 生成的扩张.
 
-对 $f\left(x\right)=x^n-2\in\mathbb{Z}\left[x\right]$, 取素数 $p=2$. 由艾森斯坦判别法, $2\nmid1$ (首项系数), $2\mid0$ (中间各项系数均为 $0$), 且 $2^2=4\nmid-2$ (常数项), 故 $f\left(x\right)$ 在 $\mathbb{Q}\left[x\right]$ 上不可约.
+对 $f\left(x\right)=x^n-2\in\mathbb{Z}\left[x\right]$, 取素数 $p=2$. 由 Eisenstein 判别法, $2\nmid1$ (首项系数), $2\mid0$ (中间各项系数均为 $0$), 且 $2^2=4\nmid-2$ (常数项), 故 $f\left(x\right)$ 在 $\mathbb{Q}\left[x\right]$ 上不可约.
 
 因而 $\deg\left(\theta,\mathbb{Q}\right)=n$. 由**定理 4.2.13 (单代数扩张的结构)**, $\left[K:\mathbb{Q}\right]=\left[\mathbb{Q}\left(\theta\right):\mathbb{Q}\right]=n$. 又 $K/\mathbb{Q}$ 为单代数扩张, 故为代数扩张.
 
@@ -96,13 +96,13 @@ $\blacksquare$
 
 (1) 反设 $x^p-t$ 在 $E\left[x\right]$ 中非平凡分解, $x^p-t=f\left(x\right)g\left(x\right)$, 其中 $f,g$ 首一, $1\le\deg{}f=k<{}p$.
 
-设 $\theta$ 为 $x^p-t$ 在某分裂域中的根, 则 $\theta^p=t$. 由特征 $p$ 下的弗罗贝尼乌斯映射, $\left(x-\theta\right)^p=x^p-\theta^p=x^p-t$. 故在分裂域中 $x^p-t=\left(x-\theta\right)^p$, 从而 $f\left(x\right)=\left(x-\theta\right)^k$.
+设 $\theta$ 为 $x^p-t$ 在某分裂域中的根, 则 $\theta^p=t$. 由特征 $p$ 下的 Frobenius 映射, $\left(x-\theta\right)^p=x^p-\theta^p=x^p-t$. 故在分裂域中 $x^p-t=\left(x-\theta\right)^p$, 从而 $f\left(x\right)=\left(x-\theta\right)^k$.
 
 $f\left(x\right)$ 中 $x^{k-1}$ 的系数为 $-k\theta$. 因 $f\in{}E\left[x\right]$, 该系数属于 $E$, 故 $k\theta\in{}E$. 又 $1\le{}k<{}p$, 在特征 $p$ 域中 $k\ne0$, 故 $k$ 可逆, 从而 $\theta\in{}E$.
 
 但 $\theta\in{}E=\mathbb{F}_p\left(t\right)$ 意味着存在互素多项式 $f_0\left(t\right),g_0\left(t\right)\in\mathbb{F}_p\left[t\right]$ 使 $\theta=f_0\left(t\right)/g_0\left(t\right)$. 由 $\theta^p=t$ 得 $f_0\left(t\right)^p=t\,g_0\left(t\right)^p$. 比较两边次数: 左端次数为 $p\deg{}f_0$, 右端次数为 $1+p\deg{}g_0$. 左端被 $p$ 整除, 右端模 $p$ 余 $1$, 矛盾. 故 $\theta\notin{}E$, 从而 $x^p-t$ 在 $E\left[x\right]$ 中不可约.
 
-(2) 在 $E\left(\theta\right)$ 中, 由特征 $p$ 下的弗罗贝尼乌斯映射, $x^p-t=x^p-\theta^p=\left(x-\theta\right)^p$. 其中 $x-\theta$ 已是一次多项式, 自然不可约. 故 $x^p-t$ 在 $E\left(\theta\right)$ 上的不可约分解为 $\left(x-\theta\right)^p$.
+(2) 在 $E\left(\theta\right)$ 中, 由特征 $p$ 下的 Frobenius 映射, $x^p-t=x^p-\theta^p=\left(x-\theta\right)^p$. 其中 $x-\theta$ 已是一次多项式, 自然不可约. 故 $x^p-t$ 在 $E\left(\theta\right)$ 上的不可约分解为 $\left(x-\theta\right)^p$.
 
 $\blacksquare$
 
@@ -132,11 +132,11 @@ $\blacksquare$
 
 ### 解答 4.4-5
 
-必要性. 设 $x^p-c$ 在 $F$ 中有根 $\alpha$, 即 $\alpha^p=c$, $\alpha\in{}F$. 由特征 $p$ 下的弗罗贝尼乌斯映射, $x^p-c=x^p-\alpha^p=\left(x-\alpha\right)^p$. 因 $p\ge2$, 上式给出 $x^p-c$ 在 $F\left[x\right]$ 中的非平凡分解, 故 $x^p-c$ 可约. 因而不可约必有根的反面成立, 即不可约推出 $x^p-c$ 在 $F$ 中无根.
+必要性. 设 $x^p-c$ 在 $F$ 中有根 $\alpha$, 即 $\alpha^p=c$, $\alpha\in{}F$. 由特征 $p$ 下的 Frobenius 映射, $x^p-c=x^p-\alpha^p=\left(x-\alpha\right)^p$. 因 $p\ge2$, 上式给出 $x^p-c$ 在 $F\left[x\right]$ 中的非平凡分解, 故 $x^p-c$ 可约. 因而不可约必有根的反面成立, 即不可约推出 $x^p-c$ 在 $F$ 中无根.
 
 充分性. 反设 $x^p-c$ 在 $F$ 中无根, 但 $x^p-c$ 在 $F\left[x\right]$ 中可约, 即存在非常数首一多项式 $f\left(x\right),g\left(x\right)\in{}F\left[x\right]$ 使 $x^p-c=f\left(x\right)g\left(x\right)$, 其中 $1\le\deg{}f=k<{}p$.
 
-设 $E$ 为 $x^p-c$ 的分裂域, $\alpha\in{}E$ 为其根. 由特征 $p$ 下的弗罗贝尼乌斯映射, 在 $E\left[x\right]$ 中有 $x^p-c=\left(x-\alpha\right)^p$. 因 $f$ 首一, 比较分解得 $f\left(x\right)=\left(x-\alpha\right)^k$.
+设 $E$ 为 $x^p-c$ 的分裂域, $\alpha\in{}E$ 为其根. 由特征 $p$ 下的 Frobenius 映射, 在 $E\left[x\right]$ 中有 $x^p-c=\left(x-\alpha\right)^p$. 因 $f$ 首一, 比较分解得 $f\left(x\right)=\left(x-\alpha\right)^k$.
 
 $f\left(x\right)=\left(x-\alpha\right)^k$ 中 $x^{k-1}$ 的系数为 $-k\alpha$. 因 $f\in{}F\left[x\right]$, 该系数属于 $F$, 故 $k\alpha\in{}F$. 又 $1\le{}k<{}p$, 在特征 $p$ 域中 $k\ne0$, 因而 $k$ 在 $F$ 中可逆, 故 $\alpha=\left(k\alpha\right)\cdot{}k^{-1}\in{}F$.
 

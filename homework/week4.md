@@ -24,17 +24,17 @@
 > 
 > 设群 $G$ 作用在 $X$ 上, $x\in{}X$, 则 $\left|O_x\right|=\left|G/F_x\right|=\left[G:F_x\right]$; 从而 $\left|O_x\right|\mid\left|G\right|$.
 
-> **定理 1.10.8 (西罗第二定理)**
+> **定理 1.10.8 (Sylow 第二定理)**
 > 
-> 设 $P$ 是 $G$ 的一个西罗 $p$-子群, $H$ 是 $G$ 的一个 $p^{k}$ 阶子群, $k\le{}l$ (其中 $\left|G\right|=p^{l}m$, $\left(p,m\right)=1$), 则存在 $g\in{}G$ 使 $H\subseteq{}gPg^{-1}$. 特别地, $G$ 的西罗 $p$-子群相互共轭.
+> 设 $P$ 是 $G$ 的一个 Sylow $p$-子群, $H$ 是 $G$ 的一个 $p^{k}$ 阶子群, $k\le{}l$ (其中 $\left|G\right|=p^{l}m$, $\left(p,m\right)=1$), 则存在 $g\in{}G$ 使 $H\subseteq{}gPg^{-1}$. 特别地, $G$ 的 Sylow $p$-子群相互共轭.
 
-> **定理 1.10.10 (西罗第三定理)**
+> **定理 1.10.10 (Sylow 第三定理)**
 > 
-> 设 $G$ 的西罗 $p$-子群的个数为 $n_{p}$, 则 (1) $G$ 的西罗 $p$-子群 $P\triangleleft{}G$ 当且仅当 $n_{p}=1$; (2) $n_{p}\mid{}m$ 且 $n_{p}\equiv1\pmod{p}$, 其中 $\left|G\right|=p^{l}m$, $\left(p,m\right)=1$.
+> 设 $G$ 的 Sylow $p$-子群的个数为 $n_{p}$, 则 (1) $G$ 的 Sylow $p$-子群 $P\triangleleft{}G$ 当且仅当 $n_{p}=1$; (2) $n_{p}\mid{}m$ 且 $n_{p}\equiv1\pmod{p}$, 其中 $\left|G\right|=p^{l}m$, $\left(p,m\right)=1$.
 
 ## 1.9-5
 
-记 $V_k\left(\mathbb{R}^n\right)$ 为 $\mathbb{R}^n$ 中所有 $k$ 元标准正交向量组的全体, 称为斯蒂弗尔流形. 对任意 $\rho\in{}O\left(n\right)$, $\left(\alpha_1,\cdots,\alpha_k\right)\in{}V_k\left(\mathbb{R}^n\right)$, 定义
+记 $V_k\left(\mathbb{R}^n\right)$ 为 $\mathbb{R}^n$ 中所有 $k$ 元标准正交向量组的全体, 称为 Stiefel 流形. 对任意 $\rho\in{}O\left(n\right)$, $\left(\alpha_1,\cdots,\alpha_k\right)\in{}V_k\left(\mathbb{R}^n\right)$, 定义
 
 $$
 \rho\left(\alpha_1,\cdots,\alpha_k\right)=\left(\rho\left(\alpha_1\right),\cdots,\rho\left(\alpha_k\right)\right).
@@ -76,7 +76,7 @@ $\blacksquare$
 
 ### 解答 1.9-6
 
-复射影空间与复格拉斯曼流形. 复射影空间 $P^{n-1}\left(\mathbb{C}\right)$ 为 $\mathbb{C}^n$ 的所有 $1$ 维复子空间的全体, 复格拉斯曼流形 $\mathrm{Gr}_{\mathbb{C}}\left(k,n\right)$ 为 $\mathbb{C}^n$ 的所有 $k$ 维复子空间的全体. $\mathrm{GL}\left(n,\mathbb{C}\right)$ 分别以 $\rho\left(W\right)=\rho{}W$ 作用于二者, 由线性映射保持子空间维数 与复情形的等价论证 (与实情形完全相同), 由**定义 1.9.1 (群作用)** 与**定义 1.9.7 (可递作用与有效作用)**, 这是两个可递作用.
+复射影空间与复 Grassmann 流形. 复射影空间 $P^{n-1}\left(\mathbb{C}\right)$ 为 $\mathbb{C}^n$ 的所有 $1$ 维复子空间的全体, 复 Grassmann 流形 $\mathrm{Gr}_{\mathbb{C}}\left(k,n\right)$ 为 $\mathbb{C}^n$ 的所有 $k$ 维复子空间的全体. $\mathrm{GL}\left(n,\mathbb{C}\right)$ 分别以 $\rho\left(W\right)=\rho{}W$ 作用于二者, 由线性映射保持子空间维数 与复情形的等价论证 (与实情形完全相同), 由**定义 1.9.1 (群作用)** 与**定义 1.9.7 (可递作用与有效作用)**, 这是两个可递作用.
 
 由**定义 1.9.9 (轨道与迷向子群)**, 分别取 $W_0=\mathbb{C}e_1$ 与 $W_0=\mathrm{span}\left(e_1,\cdots,e_k\right)$, 迷向子群分别为
 
@@ -90,19 +90,19 @@ $$
 F_{W_0}=\left\{\begin{bmatrix}A&B\\0&C\end{bmatrix}\;\middle|\;A\in\mathrm{GL}\left(k,\mathbb{C}\right),\;C\in\mathrm{GL}\left(n-k,\mathbb{C}\right),\;B\in\mathbb{C}^{k\times\left(n-k\right)}\right\}.
 $$
 
-复斯蒂弗尔流形. 记 $V_k\left(\mathbb{C}^n\right)$ 为 $\mathbb{C}^n$ 中所有 $k$ 元标准正交向量组 (关于标准埃尔米特内积) 的全体. $U\left(n\right)$ 以
+复 Stiefel 流形. 记 $V_k\left(\mathbb{C}^n\right)$ 为 $\mathbb{C}^n$ 中所有 $k$ 元标准正交向量组 (关于标准 Hermite 内积) 的全体. $U\left(n\right)$ 以
 
 $$
 \rho\left(\alpha_1,\cdots,\alpha_k\right)=\left(\rho\alpha_1,\cdots,\rho\alpha_k\right)
 $$
 
-作用于其上. 由正交与酉变换, 酉变换保持埃尔米特内积, 故定义合理, 由**定义 1.9.1 (群作用)** 这是作用. 作用可递: 由正交与酉变换, 两组标准正交向量组分别扩充为标准正交基, 对应的酉映射即为所求. 由**定义 1.9.9 (轨道与迷向子群)**, 取基准 $\left(e_1,\cdots,e_k\right)$, 迷向子群为
+作用于其上. 由正交与酉变换, 酉变换保持 Hermite 内积, 故定义合理, 由**定义 1.9.1 (群作用)** 这是作用. 作用可递: 由正交与酉变换, 两组标准正交向量组分别扩充为标准正交基, 对应的酉映射即为所求. 由**定义 1.9.9 (轨道与迷向子群)**, 取基准 $\left(e_1,\cdots,e_k\right)$, 迷向子群为
 
 $$
 F=\left\{\begin{bmatrix}I_k&0\\0&A\end{bmatrix}\;\middle|\;A\in{}U\left(n-k\right)\right\}.
 $$
 
-可递性判断. $\mathrm{SL}\left(n,\mathbb{C}\right)$ 在复射影空间与复格拉斯曼流形上可递 (仿实情形调整行列式); $U\left(n\right)$ 在复射影空间,复格拉斯曼流形与复斯蒂弗尔流形上均可递; $\mathrm{SU}\left(n\right)$ 在相应集合上, 当维数足够时亦可递.
+可递性判断. $\mathrm{SL}\left(n,\mathbb{C}\right)$ 在复射影空间与复 Grassmann 流形上可递 (仿实情形调整行列式); $U\left(n\right)$ 在复射影空间,复 Grassmann 流形与复 Stiefel 流形上均可递; $\mathrm{SU}\left(n\right)$ 在相应集合上, 当维数足够时亦可递.
 
 $\blacksquare$
 
@@ -114,7 +114,7 @@ $$
 H=\left\{z=x+iy\in\mathbb{C}\mid{}y>0\right\},
 $$
 
-称为庞加莱上半平面. 对任意
+称为 Poincaré 上半平面. 对任意
 
 $$
 g=\begin{bmatrix}a&b\\c&d\end{bmatrix}\in\mathrm{SL}\left(2,\mathbb{R}\right),
@@ -182,7 +182,7 @@ $\blacksquare$
 
 ## 1.9-19
 
-(费马两平方和定理) 设 $p=4k+1$ 为素数,
+(Fermat 两平方和定理) 设 $p=4k+1$ 为素数,
 
 $$
 X=\left\{\left(x,y,z\right)\in\mathbb{N}^{3}\mid{}x^{2}+4yz=p\right\}.
@@ -269,7 +269,7 @@ $\blacksquare$
 
 ## 1.9-20
 
-(伯恩赛德引理) 设群 $G$ 作用在集合 $X$ 上, 令 $t$ 表示 $X$ 在 $G$ 作用下的轨道的个数. 对任意 $g\in{}G$, $F\left(g\right)$ 表示 $X$ 在 $g$ 作用下不动点的个数, 即
+(Burnside 引理) 设群 $G$ 作用在集合 $X$ 上, 令 $t$ 表示 $X$ 在 $G$ 作用下的轨道的个数. 对任意 $g\in{}G$, $F\left(g\right)$ 表示 $X$ 在 $g$ 作用下不动点的个数, 即
 
 $$
 F\left(g\right)=\left|\left\{x\in{}X\mid{}gx=x\right\}\right|.
@@ -329,9 +329,9 @@ $\blacksquare$
 
 ### 解答 1.10-10
 
-不妨设 $p<{}q$. 由**定理 1.10.10 (西罗第三定理)**, 西罗 $q$-子群的个数 $n_{q}$ 满足 $n_{q}\mid{}p$ 且 $n_{q}\equiv1\pmod{q}$. 因 $p<{}q$, $n_{q}$ 作为 $p$ 的正因子只能是 $1$ 或 $p$. 若 $n_{q}=p$, 则 $p\equiv1\pmod{q}$, 即 $q\mid{}p-1$; 但 $p<{}q$ 蕴含 $p-1<{}q$, 矛盾. 故 $n_{q}=1$.
+不妨设 $p<{}q$. 由**定理 1.10.10 (Sylow 第三定理)**, Sylow $q$-子群的个数 $n_{q}$ 满足 $n_{q}\mid{}p$ 且 $n_{q}\equiv1\pmod{q}$. 因 $p<{}q$, $n_{q}$ 作为 $p$ 的正因子只能是 $1$ 或 $p$. 若 $n_{q}=p$, 则 $p\equiv1\pmod{q}$, 即 $q\mid{}p-1$; 但 $p<{}q$ 蕴含 $p-1<{}q$, 矛盾. 故 $n_{q}=1$.
 
-于是 $G$ 的西罗 $q$-子群 $Q$ 唯一, 由**定理 1.10.10 (西罗第三定理)** (1), $Q\triangleleft{}G$. 又 $\left|Q\right|=q$ 为素数, 由素数阶群与循环群的可解性, $Q$ 是循环群, 从而是可解群. 商群 $G/Q$ 的阶为 $p$, 也是素数阶循环群, 由素数阶群与循环群的可解性 亦是可解群.
+于是 $G$ 的 Sylow $q$-子群 $Q$ 唯一, 由**定理 1.10.10 (Sylow 第三定理)** (1), $Q\triangleleft{}G$. 又 $\left|Q\right|=q$ 为素数, 由素数阶群与循环群的可解性, $Q$ 是循环群, 从而是可解群. 商群 $G/Q$ 的阶为 $p$, 也是素数阶循环群, 由素数阶群与循环群的可解性 亦是可解群.
 
 由**引理 1.8.8 (可解群的遗传性)**, $Q$ 与 $G/Q$ 均可解, 故 $G$ 可解.
 

@@ -1,10 +1,10 @@
 # week3
 
-> **定理 1.2.22 (拉格朗日定理)**
+> **定理 1.2.22 (Lagrange 定理)**
 > 
 > 设 $G$ 是有限群, $H<{}G$, 则 $\left|G\right|=\left[G:H\right]\cdot\left|H\right|$, 其中 $\left[G:H\right]$ 为 $H$ 在 $G$ 中的指数. 从而子群 $H$ 的阶是群 $G$ 的阶的因子, 特别地, 任何元素的阶也是 $\left|G\right|$ 的因子.
 
-> **定理 1.4.10 (凯莱定理)**
+> **定理 1.4.10 (Cayley 定理)**
 > 
 > 任何群 $G$ 与对称群 $S_G$ 的一个子群同构; 事实上映射 $L:G\to{}L_G$, $a\mapsto{}L_a$ 是单同态.
 
@@ -46,13 +46,13 @@
 
 断言: 对每个 $d\mid{}n$, $f\left(d\right)\le\varphi\left(d\right)$. 若 $f\left(d\right)=0$, 断言显然. 若 $f\left(d\right)>0$, 取 $a\in{}G$ 使 $a$ 的阶为 $d$, 则 $\left\langle{}a\right\rangle$ 是 $G$ 的 $d$ 阶循环子群. 由题设, $G$ 中至多有一个 $d$ 阶子群, 故 $G$ 中任意 $d$ 阶元 $b$ 都满足 $\left\langle{}b\right\rangle=\left\langle{}a\right\rangle$, 即 $b$ 是 $d$ 阶循环群 $\left\langle{}a\right\rangle$ 的生成元. 由循环群的生成元个数, $d$ 阶循环群中恰有 $\varphi\left(d\right)$ 个生成元, 故 $f\left(d\right)=\varphi\left(d\right)\le\varphi\left(d\right)$. 断言得证.
 
-由**定理 1.2.22 (拉格朗日定理)**, $G$ 中每个元素的阶都整除 $n$, 故 $G$ 中每个元素都恰好落入某个 $d\mid{}n$ 的计数 $f\left(d\right)$ 中, 即
+由**定理 1.2.22 (Lagrange 定理)**, $G$ 中每个元素的阶都整除 $n$, 故 $G$ 中每个元素都恰好落入某个 $d\mid{}n$ 的计数 $f\left(d\right)$ 中, 即
 
 $$
 n=\left|G\right|=\sum_{d\mid{}n}f\left(d\right).
 $$
 
-又由欧拉函数与整除恒等式, $\sum_{d\mid{}n}\varphi\left(d\right)=n$. 结合上述断言,
+又由 Euler 函数与整除恒等式, $\sum_{d\mid{}n}\varphi\left(d\right)=n$. 结合上述断言,
 
 $$
 n=\sum_{d\mid{}n}f\left(d\right)\le\sum_{d\mid{}n}\varphi\left(d\right)=n.
@@ -112,7 +112,7 @@ $\blacksquare$
 
 因此 $n\ge5$ 时, $S_n$ 的非平凡正规子群只有 $A_n$.
 
-情形 $n=4$. $\left|S_4\right|=24$, $\left|A_4\right|=12$, $A_4\triangleleft{}S_4$. 由$S_4$ 的共轭类, $S_4$ 的共轭类大小分别为 $1,6,3,8,6$; 由正规子群是共轭类的并及**定理 1.2.22 (拉格朗日定理)**, 正规子群的阶必为若干共轭类大小之和且整除 $24$, 可能的阶为 $1,4,12,24$, 对应正规子群 $\left\{e\right\}$, $K_4$, $A_4$, $S_4$. 故非平凡正规子群为 $A_4$ 与 $K_4$.
+情形 $n=4$. $\left|S_4\right|=24$, $\left|A_4\right|=12$, $A_4\triangleleft{}S_4$. 由$S_4$ 的共轭类, $S_4$ 的共轭类大小分别为 $1,6,3,8,6$; 由正规子群是共轭类的并及**定理 1.2.22 (Lagrange 定理)**, 正规子群的阶必为若干共轭类大小之和且整除 $24$, 可能的阶为 $1,4,12,24$, 对应正规子群 $\left\{e\right\}$, $K_4$, $A_4$, $S_4$. 故非平凡正规子群为 $A_4$ 与 $K_4$.
 
 情形 $n=3$. $\left|S_3\right|=6$, $\left|A_3\right|=3$, $A_3\triangleleft{}S_3$ 且指数为 $2$. 由正规子群是共轭类的并, $S_3$ 的共轭类大小分别为 $1,3,2$, 可能组成正规子群的阶为 $1,3,6$, 故正规子群为 $\left\{e\right\},A_3,S_3$, 非平凡者为 $A_3$.
 
@@ -128,7 +128,7 @@ $\blacksquare$
 
 ### 解答 1.6-11
 
-先构造群同态 $\psi:G\to\left\{1,-1\right\}$. 由**定理 1.4.10 (凯莱定理)**, 左正则表示 $\lambda:G\to{}S_G$, $g\mapsto{}L_g$ (其中 $L_g\left(x\right)=gx$) 是单同态; 视 $S_G$ 为 $S_{2n}$ (因 $\left|G\right|=2n$). 由**例 1.4.17** 及符号同态, 符号同态 $\mathrm{sgn}:S_{2n}\to\left\{1,-1\right\}$ 是群同态. 复合得 $\psi=\mathrm{sgn}\circ\lambda:G\to\left\{1,-1\right\}$ 是群同态.
+先构造群同态 $\psi:G\to\left\{1,-1\right\}$. 由**定理 1.4.10 (Cayley 定理)**, 左正则表示 $\lambda:G\to{}S_G$, $g\mapsto{}L_g$ (其中 $L_g\left(x\right)=gx$) 是单同态; 视 $S_G$ 为 $S_{2n}$ (因 $\left|G\right|=2n$). 由**例 1.4.17** 及符号同态, 符号同态 $\mathrm{sgn}:S_{2n}\to\left\{1,-1\right\}$ 是群同态. 复合得 $\psi=\mathrm{sgn}\circ\lambda:G\to\left\{1,-1\right\}$ 是群同态.
 
 再证明 $\psi$ 是满射. 由偶数阶群有二阶元, $G$ 中存在二阶元 $a$ (因 $\left|G\right|=2n$ 为偶数). 则 $\lambda\left(a\right)=L_a$, 且对任意 $x\in{}G$, $L_a^2\left(x\right)=a^2x=x$, 故 $L_a$ 是对合; 又 $a\ne{}e$, 若 $L_a\left(x\right)=x$ 即 $ax=x$, 则 $a=e$, 矛盾, 故 $L_a$ 无不动点. 因此 $L_a$ 是 $G$ (共 $2n$ 个文字) 上的 $n$ 个不相交对换之积, 由符号同态, $\mathrm{sgn}\left(L_a\right)=\left(-1\right)^{n}=-1$ (因 $n$ 为奇数). 故 $\psi\left(a\right)=-1$, 而 $\psi\left(e\right)=1$, 于是 $\psi:G\to\left\{1,-1\right\}$ 是满同态.
 
@@ -221,9 +221,9 @@ G_2\triangleright{}G_3\triangleright\cdots\triangleright{}G_t=\left\{e\right\}
 G_2\triangleright{}K_3\triangleright{}K_4\triangleright\cdots\triangleright{}K_r=\left\{e\right\}
 $$
 
-都是 $G_2$ 的合成序列. 由**定理 1.7.13 (若尔当-赫尔德定理)**, 群 $G_2$ 的这两个合成序列同构. 补上二者共同的首因子 $G/G_2$ 后, 由**定义 1.7.12 (同构序列)**, $S_1$ 与 $S_3$ 同构.
+都是 $G_2$ 的合成序列. 由**定理 1.7.13 (Jordan-Hölder 定理)**, 群 $G_2$ 的这两个合成序列同构. 补上二者共同的首因子 $G/G_2$ 后, 由**定义 1.7.12 (同构序列)**, $S_1$ 与 $S_3$ 同构.
 
-同理证 $S_2$ 与 $S_4$ 同构. $S_2$ 与 $S_4$ 的首因子均为 $G/H_2$; 尾段 $H_2\triangleright{}H_3\triangleright\cdots\triangleright\left\{e\right\}$ 与 $H_2\triangleright{}K_3\triangleright{}K_4\triangleright\cdots\triangleright\left\{e\right\}$ 都是 $H_2$ 的合成序列, 由**定理 1.7.13 (若尔当-赫尔德定理)** 它们同构, 补上共同首因子 $G/H_2$ 后, $S_2$ 与 $S_4$ 同构.
+同理证 $S_2$ 与 $S_4$ 同构. $S_2$ 与 $S_4$ 的首因子均为 $G/H_2$; 尾段 $H_2\triangleright{}H_3\triangleright\cdots\triangleright\left\{e\right\}$ 与 $H_2\triangleright{}K_3\triangleright{}K_4\triangleright\cdots\triangleright\left\{e\right\}$ 都是 $H_2$ 的合成序列, 由**定理 1.7.13 (Jordan-Hölder 定理)** 它们同构, 补上共同首因子 $G/H_2$ 后, $S_2$ 与 $S_4$ 同构.
 
 综上, $S_1\cong{}S_3\cong{}S_4\cong{}S_2$, 即四个合成序列彼此等价.
 
@@ -235,11 +235,11 @@ $\blacksquare$
 
 ### 解答 1.8-12
 
-先证第一部分. 由群到置换矩阵的忠实表示及**定理 1.4.10 (凯莱定理)**, $n$ 阶可解群 $G$ 同构于 $\mathrm{GL}\left(V\right)$ 的一个子群, 其中 $V=\mathbb{C}^{n}$; 由可解性在同构下保持, 可设 $G$ 本身是 $\mathrm{GL}\left(V\right)$ 的可解子群. 下面对 $\dim{}V$ 作归纳, 证明 $G$ 可同时上三角化, 即 $G$ 共轭于上三角矩阵群 $B$ 的子群.
+先证第一部分. 由群到置换矩阵的忠实表示及**定理 1.4.10 (Cayley 定理)**, $n$ 阶可解群 $G$ 同构于 $\mathrm{GL}\left(V\right)$ 的一个子群, 其中 $V=\mathbb{C}^{n}$; 由可解性在同构下保持, 可设 $G$ 本身是 $\mathrm{GL}\left(V\right)$ 的可解子群. 下面对 $\dim{}V$ 作归纳, 证明 $G$ 可同时上三角化, 即 $G$ 共轭于上三角矩阵群 $B$ 的子群.
 
 归纳基础: 当 $\dim{}V=1$ 时, $\mathrm{GL}\left(V\right)\cong\mathbb{C}^{*}$ 本身就是上三角矩阵群, 结论显然成立.
 
-归纳步: 设 $\dim{}V=n>1$. 由**定义 1.8.7 (可解群与幂零群)**, $G$ 的换位子群 $G^{\prime}=\left[G,G\right]$ 是 $G$ 的真正规子群; 由**引理 1.8.5**, $G/G^{\prime}$ 为 阿贝尔群. 由**引理 1.8.8 (可解群的遗传性)**, $G^{\prime}$ 是可解群. 由归纳假设 (对 $G^{\prime}$ 在 $V$ 上反复运用基础情形的结果), $G^{\prime}$ 在 $V$ 上有公共特征向量; 设 $\lambda$ 是 $G^{\prime}$ 的一个特征标, 记其特征子空间为
+归纳步: 设 $\dim{}V=n>1$. 由**定义 1.8.7 (可解群与幂零群)**, $G$ 的换位子群 $G^{\prime}=\left[G,G\right]$ 是 $G$ 的真正规子群; 由**引理 1.8.5**, $G/G^{\prime}$ 为 Abel 群. 由**引理 1.8.8 (可解群的遗传性)**, $G^{\prime}$ 是可解群. 由归纳假设 (对 $G^{\prime}$ 在 $V$ 上反复运用基础情形的结果), $G^{\prime}$ 在 $V$ 上有公共特征向量; 设 $\lambda$ 是 $G^{\prime}$ 的一个特征标, 记其特征子空间为
 
 $$
 V_{\lambda}=\left\{v\in{}V\mid\sigma{}v=\lambda\left(\sigma\right)v,\forall\sigma\in{}G^{\prime}\right\}.
@@ -251,9 +251,9 @@ $$
 \sigma\left(\tau{}v\right)=\tau\left(\tau^{-1}\sigma\tau\right)v=\tau\lambda\left(\tau^{-1}\sigma\tau\right)v=\lambda\left(\tau^{-1}\sigma\tau\right)\tau{}v,
 $$
 
-故由特征标与公共特征子空间, $\tau{}v\in{}V_{\lambda^{\tau}}$, 其中 $\lambda^{\tau}\left(\sigma\right)=\lambda\left(\tau^{-1}\sigma\tau\right)$. 由于 $G/G^{\prime}$ 是 阿贝尔群, $G$ 在 $G^{\prime}$ 的特征标集上的共轭作用轨道有限, 取其中一个轨道对应的特征子空间之和, 即得一个非零的 $G$-不变子空间 $W$.
+故由特征标与公共特征子空间, $\tau{}v\in{}V_{\lambda^{\tau}}$, 其中 $\lambda^{\tau}\left(\sigma\right)=\lambda\left(\tau^{-1}\sigma\tau\right)$. 由于 $G/G^{\prime}$ 是 Abel 群, $G$ 在 $G^{\prime}$ 的特征标集上的共轭作用轨道有限, 取其中一个轨道对应的特征子空间之和, 即得一个非零的 $G$-不变子空间 $W$.
 
-在 $W$ 上, 因 $G/G^{\prime}$ 为 阿贝尔群而 $G^{\prime}$ 在 $W$ 上以标量作用, 故 $G$ 在 $W$ 上的像的换位子群为标量群, $G$ 的像在 $\mathrm{GL}\left(W\right)$ 中是 阿贝尔化的; 由交换线性变换族的公共特征向量, $W$ 中存在 $G$ 的公共特征向量, 即存在一维 $G$-不变子空间 $L\subseteq{}V$.
+在 $W$ 上, 因 $G/G^{\prime}$ 为 Abel 群而 $G^{\prime}$ 在 $W$ 上以标量作用, 故 $G$ 在 $W$ 上的像的换位子群为标量群, $G$ 的像在 $\mathrm{GL}\left(W\right)$ 中是 Abel 化的; 由交换线性变换族的公共特征向量, $W$ 中存在 $G$ 的公共特征向量, 即存在一维 $G$-不变子空间 $L\subseteq{}V$.
 
 于是 $G$ 在商空间 $V/L$ 上诱导一个可解子群 (由可解性在同构下保持与商群的可解性, 或**引理 1.8.8 (可解群的遗传性)**), 由归纳假设, $G$ 在 $V/L$ 上可上三角化. 因而在 $V$ 中可取一组基, 使 $L$ 为第一个基向量张成的子空间, 而商空间的上三角化给出 $G$ 在 $V$ 上的上三角矩阵表示. 故 $G$ 共轭于 $B$ 的一个子群, 即 $G$ 同构于 $B$ 的某个子群.
 
@@ -271,7 +271,7 @@ $\blacksquare$
 
 (1) 记 $\mathbb{R}^n$ 的所有 $1$ 维子空间的全体为 $P^{n-1}\left(\mathbb{R}\right)$, 称为实射影空间. 对任意 $\rho\in\mathrm{GL}\left(n,\mathbb{R}\right)$, $W\in{}P^{n-1}\left(\mathbb{R}\right)$, $\rho\left(W\right)$ 也是一个 $1$ 维子空间. 试验证这是 $\mathrm{GL}\left(n,\mathbb{R}\right)$ 在 $P^{n-1}\left(\mathbb{R}\right)$ 上的可递作用, 并求迷向子群.
 
-(2) 记 $\mathbb{R}^n$ 的所有 $k$ 维子空间的全体为 $\mathrm{Gr}\left(k,n\right)$, 称为格拉斯曼流形. 对任意 $\rho\in\mathrm{GL}\left(n,\mathbb{R}\right)$, $W\in\mathrm{Gr}\left(k,n\right)$, $\rho\left(W\right)$ 也是一个 $k$ 维子空间. 试验证这是 $\mathrm{GL}\left(n,\mathbb{R}\right)$ 在 $\mathrm{Gr}\left(k,n\right)$ 上的可递作用, 并求迷向子群.
+(2) 记 $\mathbb{R}^n$ 的所有 $k$ 维子空间的全体为 $\mathrm{Gr}\left(k,n\right)$, 称为 Grassmann 流形. 对任意 $\rho\in\mathrm{GL}\left(n,\mathbb{R}\right)$, $W\in\mathrm{Gr}\left(k,n\right)$, $\rho\left(W\right)$ 也是一个 $k$ 维子空间. 试验证这是 $\mathrm{GL}\left(n,\mathbb{R}\right)$ 在 $\mathrm{Gr}\left(k,n\right)$ 上的可递作用, 并求迷向子群.
 
 (3) 考虑 $\mathrm{SL}\left(n,\mathbb{R}\right)$, $O\left(n\right)$, $\mathrm{SO}\left(n\right)$ 在上述集合上的作用并判断其可递性.
 

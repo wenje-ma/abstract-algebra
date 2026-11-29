@@ -1,8 +1,8 @@
 # week5
 
-> **定理 1.10.10 (西罗第三定理)**
+> **定理 1.10.10 (Sylow 第三定理)**
 > 
-> 设 $G$ 的西罗 $p$-子群的个数为 $n_{p}$, 则 (1) $G$ 的西罗 $p$-子群 $P\triangleleft{}G$ 当且仅当 $n_{p}=1$; (2) $n_{p}\mid{}m$ 且 $n_{p}\equiv1\pmod{p}$, 其中 $\left|G\right|=p^{l}m$, $\left(p,m\right)=1$. $\left(e+x\right)^{-1}=e-x+x^{2}-\cdots+\left(-1\right)^{m-1}x^{m-1}$. $\left(a-b\right)^{n}=\sum_{k=0}^{n}\binom{n}{k}a^{k}\left(-b\right)^{n-k}$, 且 $R$ 交换保证各项可以合并.
+> 设 $G$ 的 Sylow $p$-子群的个数为 $n_{p}$, 则 (1) $G$ 的 Sylow $p$-子群 $P\triangleleft{}G$ 当且仅当 $n_{p}=1$; (2) $n_{p}\mid{}m$ 且 $n_{p}\equiv1\pmod{p}$, 其中 $\left|G\right|=p^{l}m$, $\left(p,m\right)=1$. $\left(e+x\right)^{-1}=e-x+x^{2}-\cdots+\left(-1\right)^{m-1}x^{m-1}$. $\left(a-b\right)^{n}=\sum_{k=0}^{n}\binom{n}{k}a^{k}\left(-b\right)^{n-k}$, 且 $R$ 交换保证各项可以合并.
 
 > **定义 2.1.1 (环)**
 > 
@@ -26,13 +26,13 @@
 
 ## 1.10-12
 
-(弗拉蒂尼) 设 $N\triangleleft{}G$, $P$ 为 $N$ 的西罗子群, 则 $G=N_{G}\left(P\right)N$.
+(弗拉蒂尼) 设 $N\triangleleft{}G$, $P$ 为 $N$ 的 Sylow 子群, 则 $G=N_{G}\left(P\right)N$.
 
 ### 解答 1.10-12
 
-任取 $g\in{}G$. 因 $N\triangleleft{}G$, 共轭 $gPg^{-1}$ 仍为 $N$ 的子群; 又共轭保持阶, 由西罗子群与元素计数, $\left|gPg^{-1}\right|=\left|P\right|$, 故 $gPg^{-1}$ 也是 $N$ 的一个西罗 $p$-子群.
+任取 $g\in{}G$. 因 $N\triangleleft{}G$, 共轭 $gPg^{-1}$ 仍为 $N$ 的子群; 又共轭保持阶, 由 Sylow 子群与元素计数, $\left|gPg^{-1}\right|=\left|P\right|$, 故 $gPg^{-1}$ 也是 $N$ 的一个 Sylow $p$-子群.
 
-由**定理 1.10.8 (西罗第二定理)** (应用于子群 $N$), $N$ 的任意两个西罗 $p$-子群在 $N$ 中共轭, 故存在 $n\in{}N$ 使
+由**定理 1.10.8 (Sylow 第二定理)** (应用于子群 $N$), $N$ 的任意两个 Sylow $p$-子群在 $N$ 中共轭, 故存在 $n\in{}N$ 使
 
 $$
 gPg^{-1}=nPn^{-1}.$
@@ -56,11 +56,11 @@ $\blacksquare$
 
 ### 解答 1.10-15
 
-设 $\left|G\right|=pq$. 由**定理 1.10.10 (西罗第三定理)**, 西罗 $q$-子群的个数 $n_{q}$ 满足 $n_{q}\mid{}p$ 且 $n_{q}\equiv1\pmod{q}$. 因 $p<{}q$, 如 1.10-10 题所示, $n_{q}=1$. 故 $G$ 的西罗 $q$-子群 $Q$ 唯一, 由**定理 1.10.10 (西罗第三定理)** (1), $Q\triangleleft{}G$, $\left|Q\right|=q$.
+设 $\left|G\right|=pq$. 由**定理 1.10.10 (Sylow 第三定理)**, Sylow $q$-子群的个数 $n_{q}$ 满足 $n_{q}\mid{}p$ 且 $n_{q}\equiv1\pmod{q}$. 因 $p<{}q$, 如 1.10-10 题所示, $n_{q}=1$. 故 $G$ 的 Sylow $q$-子群 $Q$ 唯一, 由**定理 1.10.10 (Sylow 第三定理)** (1), $Q\triangleleft{}G$, $\left|Q\right|=q$.
 
-再考虑西罗 $p$-子群的个数 $n_{p}$. 由**定理 1.10.10 (西罗第三定理)**, $n_{p}\mid{}q$ 且 $n_{p}\equiv1\pmod{p}$. 因 $q$ 为素数, $n_{p}=1$ 或 $q$. 若 $n_{p}=q$, 则 $q\equiv1\pmod{p}$, 即 $p\mid\left(q-1\right)$, 与题设 $p\nmid\left(q-1\right)$ 矛盾. 故 $n_{p}=1$.
+再考虑 Sylow $p$-子群的个数 $n_{p}$. 由**定理 1.10.10 (Sylow 第三定理)**, $n_{p}\mid{}q$ 且 $n_{p}\equiv1\pmod{p}$. 因 $q$ 为素数, $n_{p}=1$ 或 $q$. 若 $n_{p}=q$, 则 $q\equiv1\pmod{p}$, 即 $p\mid\left(q-1\right)$, 与题设 $p\nmid\left(q-1\right)$ 矛盾. 故 $n_{p}=1$.
 
-于是 $G$ 的西罗 $p$-子群 $P$ 也唯一, 由**定理 1.10.10 (西罗第三定理)** (1), $P\triangleleft{}G$, $\left|P\right|=p$.
+于是 $G$ 的 Sylow $p$-子群 $P$ 也唯一, 由**定理 1.10.10 (Sylow 第三定理)** (1), $P\triangleleft{}G$, $\left|P\right|=p$.
 
 因 $p,q$ 互素, $P\cap{}Q=\left\{e\right\}$. 又
 
@@ -90,21 +90,21 @@ $\blacksquare$
 
 ## 1.10-20
 
-证明: $60$ 阶非阿贝尔有限单群必同构于 $A_5$.
+证明: $60$ 阶非 Abel 有限单群必同构于 $A_5$.
 
 ### 解答 1.10-20
 
-设 $G$ 是 $60$ 阶非阿贝尔单群. 先求西罗 $5$-子群的个数 $n_{5}$. 由**定理 1.10.10 (西罗第三定理)**, $n_{5}\mid12$ 且 $n_{5}\equiv1\pmod5$, 故 $n_{5}=1$ 或 $6$. 由西罗子群与元素计数, $G$ 单故 $n_{5}\ne1$, 于是 $n_{5}=6$.
+设 $G$ 是 $60$ 阶非 Abel 单群. 先求 Sylow $5$-子群的个数 $n_{5}$. 由**定理 1.10.10 (Sylow 第三定理)**, $n_{5}\mid12$ 且 $n_{5}\equiv1\pmod5$, 故 $n_{5}=1$ 或 $6$. 由 Sylow 子群与元素计数, $G$ 单故 $n_{5}\ne1$, 于是 $n_{5}=6$.
 
-每个西罗 $5$-子群是 $5$ 阶循环群, 由西罗子群与元素计数, 含 $4$ 个 $5$ 阶元; 两个不同的西罗 $5$-子群交为 $\left\{e\right\}$ (交的阶同时整除 $5$, 故只能为 $1$). 因此 $G$ 中共有 $6\times4=24$ 个 $5$ 阶元.
+每个 Sylow $5$-子群是 $5$ 阶循环群, 由 Sylow 子群与元素计数, 含 $4$ 个 $5$ 阶元; 两个不同的 Sylow $5$-子群交为 $\left\{e\right\}$ (交的阶同时整除 $5$, 故只能为 $1$). 因此 $G$ 中共有 $6\times4=24$ 个 $5$ 阶元.
 
-再考虑西罗 $2$-子群的个数 $n_{2}$. 由**定理 1.10.10 (西罗第三定理)**, $n_{2}\mid15$ 且 $n_{2}\equiv1\pmod2$, 故 $n_{2}\in\left\{1,3,5,15\right\}$. 由西罗子群与元素计数, $G$ 单故 $n_{2}\ne1$.
+再考虑 Sylow $2$-子群的个数 $n_{2}$. 由**定理 1.10.10 (Sylow 第三定理)**, $n_{2}\mid15$ 且 $n_{2}\equiv1\pmod2$, 故 $n_{2}\in\left\{1,3,5,15\right\}$. 由 Sylow 子群与元素计数, $G$ 单故 $n_{2}\ne1$.
 
-排除 $n_{2}=3$. 由群在陪集空间上的作用, $G$ 通过共轭作用在 $3$ 个西罗 $2$-子群上, 给出同态 $\pi:G\to{}S_3$. 其核 $\ker\pi$ 是 $G$ 的正规子群. 因 $G$ 单, $\ker\pi=\left\{e\right\}$ 或 $G$. 作用可递故非平凡, $\ker\pi\ne{}G$; 若 $\ker\pi=\left\{e\right\}$, 则 $G$ 同构于 $S_3$ 的子群, 而 $\left|S_3\right|=6<60$, 矛盾. 故 $n_{2}\ne3$.
+排除 $n_{2}=3$. 由群在陪集空间上的作用, $G$ 通过共轭作用在 $3$ 个 Sylow $2$-子群上, 给出同态 $\pi:G\to{}S_3$. 其核 $\ker\pi$ 是 $G$ 的正规子群. 因 $G$ 单, $\ker\pi=\left\{e\right\}$ 或 $G$. 作用可递故非平凡, $\ker\pi\ne{}G$; 若 $\ker\pi=\left\{e\right\}$, 则 $G$ 同构于 $S_3$ 的子群, 而 $\left|S_3\right|=6<60$, 矛盾. 故 $n_{2}\ne3$.
 
-处理 $n_{2}=5$. 由群在陪集空间上的作用, $G$ 共轭作用在 $5$ 个西罗 $2$-子群上, 给出同态 $\pi:G\to{}S_5$. 同理 $\ker\pi$ 为正规子群且非 $G$; 若 $\ker\pi=\left\{e\right\}$, 则 $G$ 同构于 $S_5$ 的一个 $60$ 阶子群. $S_5$ 的阶为 $120$, 该 $60$ 阶子群指数为 $2$, 由指数为 $2$ 的子群与 $S_n$ 的交错子群 必为正规子群且唯一, 即 $A_5$. 故 $G\cong{}A_5$, 结论成立.
+处理 $n_{2}=5$. 由群在陪集空间上的作用, $G$ 共轭作用在 $5$ 个 Sylow $2$-子群上, 给出同态 $\pi:G\to{}S_5$. 同理 $\ker\pi$ 为正规子群且非 $G$; 若 $\ker\pi=\left\{e\right\}$, 则 $G$ 同构于 $S_5$ 的一个 $60$ 阶子群. $S_5$ 的阶为 $120$, 该 $60$ 阶子群指数为 $2$, 由指数为 $2$ 的子群与 $S_n$ 的交错子群 必为正规子群且唯一, 即 $A_5$. 故 $G\cong{}A_5$, 结论成立.
 
-排除 $n_{2}=15$. 若任意两个不同的西罗 $2$-子群交为 $\left\{e\right\}$, 则每个 $4$ 阶西罗 $2$-子群贡献 $3$ 个非单位元 (由$4$ 阶群是交换群 与西罗子群与元素计数), 共 $15\times3=45$ 个 $2$ 阶或 $4$ 阶元, 加上 $24$ 个 $5$ 阶元, 总数 $45+24=69>60$, 矛盾. 故存在两个不同的西罗 $2$-子群 $P,Q$ 使 $\left|P\cap{}Q\right|=2$.
+排除 $n_{2}=15$. 若任意两个不同的 Sylow $2$-子群交为 $\left\{e\right\}$, 则每个 $4$ 阶 Sylow $2$-子群贡献 $3$ 个非单位元 (由$4$ 阶群是交换群 与 Sylow 子群与元素计数), 共 $15\times3=45$ 个 $2$ 阶或 $4$ 阶元, 加上 $24$ 个 $5$ 阶元, 总数 $45+24=69>60$, 矛盾. 故存在两个不同的 Sylow $2$-子群 $P,Q$ 使 $\left|P\cap{}Q\right|=2$.
 
 设 $P\cap{}Q=\left\langle{}x\right\rangle$, 其中 $x$ 为 $2$ 阶元. 因 $P,Q$ 均为 $4$ 阶群, 由$4$ 阶群是交换群 皆交换, 且 $x\in{}P\cap{}Q$, 故 $P,Q\subseteq{}N_{G}\left(\left\langle{}x\right\rangle\right)$. 又 $P\ne{}Q$, 故 $\left|N_{G}\left(\left\langle{}x\right\rangle\right)\right|>4$. 同时 $\left|N_{G}\left(\left\langle{}x\right\rangle\right)\right|\mid60$ 且被 $4$ 整除 (因含 $4$ 阶子群 $P$), 故只能为 $12,20$ 或 $60$. 若为 $60$, 则 $\left\langle{}x\right\rangle\triangleleft{}G$, 与 $G$ 单矛盾. 故 $\left|N_{G}\left(\left\langle{}x\right\rangle\right)\right|=12$ 或 $20$, 对应指数 $5$ 或 $3$.
 

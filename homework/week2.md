@@ -12,7 +12,7 @@
 > 
 > 设 $H$ 是群 $G$ 的子群, $a,b\in{}G$, 则 $aH$ 和 $bH$ 要么互不相交, 要么重合, 且 $aH=bH$ 当且仅当 $a^{-1}b\in{}H$.
 
-> **定理 1.2.22 (拉格朗日定理)**
+> **定理 1.2.22 (Lagrange 定理)**
 > 
 > 设 $G$ 是有限群, $H<{}G$, 则 $\left|G\right|=\left[G:H\right]\cdot\left|H\right|$, 其中 $\left[G:H\right]$ 为 $H$ 在 $G$ 中的指数. 从而子群 $H$ 的阶是群 $G$ 的阶的因子, 特别地, 任何元素的阶也是 $\left|G\right|$ 的因子.
 
@@ -260,13 +260,13 @@ $\blacksquare$
 
 于是对每个 $d\mid{}n$, 有 $f\left(d\right)\le\varphi\left(d\right)$.
 
-另一方面, 由**定理 1.2.22 (拉格朗日定理)**, $G$ 中每个元素的阶都是 $n$ 的因子, 故
+另一方面, 由**定理 1.2.22 (Lagrange 定理)**, $G$ 中每个元素的阶都是 $n$ 的因子, 故
 
 $$
 n=\left|G\right|=\sum_{d\mid{}n}f\left(d\right).
 $$
 
-又由欧拉函数与整除恒等式, $\sum_{d\mid{}n}\varphi\left(d\right)=n$, 故
+又由 Euler 函数与整除恒等式, $\sum_{d\mid{}n}\varphi\left(d\right)=n$, 故
 
 $$
 \sum_{d\mid{}n}f\left(d\right)=\sum_{d\mid{}n}\varphi\left(d\right)=n.

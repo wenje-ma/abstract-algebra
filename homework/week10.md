@@ -1,6 +1,6 @@
 # week10
 
-> **定理 2.7.7 (贝祖等式)**
+> **定理 2.7.7 (Bézout 等式)**
 > 
 > 设 $R$ 为主理想整环, $a,b\in{}R$, $d$ 为 $a,b$ 的一个最大公因子, 则存在 $u,v\in{}R$ 使 $d=ua+vb$.
 
@@ -16,9 +16,9 @@
 > 
 > 设自然数 $n$ 有素因数分解 $n=p_1^{m_1}p_2^{m_2}\cdots{}p_s^{m_s}$, 其中 $p_1,p_2,\cdots,p_s$ 为互不相同的素数, $m_i>0$, 则在同构意义下 $n$ 阶交换群的个数为 $\prod_{i=1}^sp\left(m_i\right)$, 其中 $p\left(m\right)$ 表示自然数 $m$ 的不同分划的个数.
 
-> **定理 3.6.3 (约当标准形)**
+> **定理 3.6.3 (Jordan 标准形)**
 > 
-> 设 $F$ 为特征为零的代数闭域, $V$ 为 $F$ 上 $n$ 维线性空间, $A$ 为 $V$ 上的线性变换, 则存在 $V$ 的一组基使得 $A$ 在该基下的矩阵为准对角矩阵 $\mathrm{diag}\left(J_1,J_2,\cdots,J_s\right)$, 其中每个 $J_i$ 都是约当块. 两个 $F$ 上 $n\times{}n$ 矩阵相似当且仅当它们具有相同的约当标准形.
+> 设 $F$ 为特征为零的代数闭域, $V$ 为 $F$ 上 $n$ 维线性空间, $A$ 为 $V$ 上的线性变换, 则存在 $V$ 的一组基使得 $A$ 在该基下的矩阵为准对角矩阵 $\mathrm{diag}\left(J_1,J_2,\cdots,J_s\right)$, 其中每个 $J_i$ 都是 Jordan 块. 两个 $F$ 上 $n\times{}n$ 矩阵相似当且仅当它们具有相同的 Jordan 标准形.
 
 ## 3.4-4
 
@@ -42,7 +42,7 @@ $\blacksquare$
 
 ## 3.4-5
 
-设 $D=\mathbb{Z}\left[i\right]$ (高斯整数环, 是主理想整环), $K$ 为 $D^3$ 中由向量 $\left(2-3i,6+9i,-18i\right)$ 生成的子模, 试求出 $D^3/K$ 的不变因子和初等因子. (题面原文开头残缺, 按数学上成立的理解补全为上述形式; 其中 $i=\sqrt{-1}$.)
+设 $D=\mathbb{Z}\left[i\right]$ (Gauss 整数环, 是主理想整环), $K$ 为 $D^3$ 中由向量 $\left(2-3i,6+9i,-18i\right)$ 生成的子模, 试求出 $D^3/K$ 的不变因子和初等因子. (题面原文开头残缺, 按数学上成立的理解补全为上述形式; 其中 $i=\sqrt{-1}$.)
 
 ### 解答 3.4-5
 
@@ -92,13 +92,13 @@ $\blacksquare$
 
 (3) 记 $d=\left(a,b\right)$ 为最大公因子. 由 $d\mid{}a$, $d\mid{}b$, 用 (2) 得 $M\left(d\right)\subset{}M\left(a\right)$ 且 $M\left(d\right)\subset{}M\left(b\right)$, 故 $M\left(d\right)\subset{}M\left(a\right)\cap{}M\left(b\right)$.
 
-反之, 若 $x\in{}M\left(a\right)\cap{}M\left(b\right)$, 则 $ax=bx=0$. 由**定理 2.7.7 (贝祖等式)**, 存在 $u,v\in{}D$ 使 $d=ua+vb$. 于是 $dx=\left(ua+vb\right)x=uax+vbx=0$, 故 $x\in{}M\left(d\right)$. 因此 $M\left(a\right)\cap{}M\left(b\right)=M\left(d\right)=M\left(\left(a,b\right)\right)$.
+反之, 若 $x\in{}M\left(a\right)\cap{}M\left(b\right)$, 则 $ax=bx=0$. 由**定理 2.7.7 (Bézout 等式)**, 存在 $u,v\in{}D$ 使 $d=ua+vb$. 于是 $dx=\left(ua+vb\right)x=uax+vbx=0$, 故 $x\in{}M\left(d\right)$. 因此 $M\left(a\right)\cap{}M\left(b\right)=M\left(d\right)=M\left(\left(a,b\right)\right)$.
 
 (4) 设 $a,b$ 互素, 即 $\left(a,b\right)=1$. 由 (2), $a\mid{}ab$, $b\mid{}ab$, 故 $M\left(a\right)\subset{}M\left(ab\right)$, $M\left(b\right)\subset{}M\left(ab\right)$, 因而 $M\left(a\right)+M\left(b\right)\subset{}M\left(ab\right)$.
 
 再求交. 由 (3), $M\left(a\right)\cap{}M\left(b\right)=M\left(\left(a,b\right)\right)=M\left(1\right)=\left\{0\right\}$ (用 (1)).
 
-最后证 $M\left(ab\right)\subset{}M\left(a\right)+M\left(b\right)$. 由 $\left(a,b\right)=1$ 及**定理 2.7.7 (贝祖等式)**, 存在 $u,v$ 使 $ua+vb=1$. 对任意 $x\in{}M\left(ab\right)$, $abx=0$. 写 $x=\left(ua+vb\right)x=uax+vbx$. 记 $x_1=vbx$, $x_2=uax$. 则 $ax_1=avbx=vabx=0$, $bx_2=buax=uabx=0$, 故 $x_1\in{}M\left(a\right)$, $x_2\in{}M\left(b\right)$, 从而 $x=x_1+x_2\in{}M\left(a\right)+M\left(b\right)$.
+最后证 $M\left(ab\right)\subset{}M\left(a\right)+M\left(b\right)$. 由 $\left(a,b\right)=1$ 及**定理 2.7.7 (Bézout 等式)**, 存在 $u,v$ 使 $ua+vb=1$. 对任意 $x\in{}M\left(ab\right)$, $abx=0$. 写 $x=\left(ua+vb\right)x=uax+vbx$. 记 $x_1=vbx$, $x_2=uax$. 则 $ax_1=avbx=vabx=0$, $bx_2=buax=uabx=0$, 故 $x_1\in{}M\left(a\right)$, $x_2\in{}M\left(b\right)$, 从而 $x=x_1+x_2\in{}M\left(a\right)+M\left(b\right)$.
 
 综上, $M\left(ab\right)=M\left(a\right)+M\left(b\right)$ 且 $M\left(a\right)\cap{}M\left(b\right)=\left\{0\right\}$, 故 $M\left(ab\right)=M\left(a\right)\oplus{}M\left(b\right)$.
 

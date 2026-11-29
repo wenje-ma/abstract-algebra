@@ -12,9 +12,9 @@
 > 
 > 设 $S$ 是幺半群, $e$ 是幺元, $a\in{}S$. 若存在 $b\in{}S$ 使得 $ba=e$ ($ab=e$), 则称 $b$ 为 $a$ 的左(右)逆元. 若 $b$ 既是 $a$ 的左逆元又是 $a$ 的右逆元, 即有 $ba=ab=e$, 则称 $b$ 为 $a$ 的逆元, 这时称 $a$ 为可逆元.
 
-> **定义 1.1.14 (群与阿贝尔群)**
+> **定义 1.1.14 (群与 Abel 群)**
 > 
-> 如果幺半群 $G$ 中的每个元都是可逆元, 则称 $G$ 为一个群. 若群中运算还满足交换律, 则称 $G$ 为交换群或阿贝尔群.
+> 如果幺半群 $G$ 中的每个元都是可逆元, 则称 $G$ 为一个群. 若群中运算还满足交换律, 则称 $G$ 为交换群或 Abel 群.
 
 ## 1.1-8
 
@@ -30,7 +30,7 @@
 
 接着验证消去律. 对任意 $a,b,c\in\mathbb{N}$, 若 $a+c=b+c$, 由非负整数加法的基本性质 (加法消去律), 得 $a=b$. 故 $\left(\mathbb{N},+\right)$ 满足左(右)消去律.
 
-最后验证 $\left(\mathbb{N},+\right)$ 不是群. 由非负整数加法的基本性质, 对任意 $b\in\mathbb{N}$ 有 $1+b\ge1>0$, 故不存在 $b\in\mathbb{N}$ 使 $1+b=0$. 因此 $1\in\mathbb{N}$ 不存在加法逆元, 即并非每个元素都可逆. 依据**定义 1.1.10 (逆元)** 与**定义 1.1.14 (群与阿贝尔群)**, 群要求每个元素都是可逆元, 故 $\left(\mathbb{N},+\right)$ 不是群.
+最后验证 $\left(\mathbb{N},+\right)$ 不是群. 由非负整数加法的基本性质, 对任意 $b\in\mathbb{N}$ 有 $1+b\ge1>0$, 故不存在 $b\in\mathbb{N}$ 使 $1+b=0$. 因此 $1\in\mathbb{N}$ 不存在加法逆元, 即并非每个元素都可逆. 依据**定义 1.1.10 (逆元)** 与**定义 1.1.14 (群与 Abel 群)**, 群要求每个元素都是可逆元, 故 $\left(\mathbb{N},+\right)$ 不是群.
 
 综上, $\left(\mathbb{N},+\right)$ 是无限交换半群, 有单位元且满足消去律, 但不是群.
 
@@ -44,7 +44,7 @@ $$
 A\triangle{}B=\left(A\setminus{}B\right)\cup\left(B\setminus{}A\right).
 $$
 
-这里 $A\setminus{}B=\left\{x\in{}A\mid{}x\notin{}B\right\}$. 试证 $\left(P\left(X\right),\triangle\right)$ 为一个群. 当 $X$ 只含有两个元素时, 试给出该群的群表, 此时称该群为克莱因群.
+这里 $A\setminus{}B=\left\{x\in{}A\mid{}x\notin{}B\right\}$. 试证 $\left(P\left(X\right),\triangle\right)$ 为一个群. 当 $X$ 只含有两个元素时, 试给出该群的群表, 此时称该群为 Klein 群.
 
 ### 解答 1.1-9
 
@@ -58,7 +58,7 @@ $$
 
 然后证逆元. 对任意 $A\in{}P\left(X\right)$, 由对称差定义, $A\triangle{}A=\left(A\setminus{}A\right)\cup\left(A\setminus{}A\right)=\emptyset$. 故 $A\triangle{}A=\emptyset$, 即 $A$ 以自身为逆元, 依据**定义 1.1.10 (逆元)**, 每个元素 $A\in{}P\left(X\right)$ 都可逆 (逆元为其自身).
 
-最后证成群. 由上面几段, $\left(P\left(X\right),\triangle\right)$ 是幺半群且每个元素都可逆, 依据**定义 1.1.14 (群与阿贝尔群)**, $\left(P\left(X\right),\triangle\right)$ 是一个群.
+最后证成群. 由上面几段, $\left(P\left(X\right),\triangle\right)$ 是幺半群且每个元素都可逆, 依据**定义 1.1.14 (群与 Abel 群)**, $\left(P\left(X\right),\triangle\right)$ 是一个群.
 
 当 $X=\left\{1,2\right\}$ 时, $P\left(X\right)=\left\{\emptyset,\left\{1\right\},\left\{2\right\},\left\{1,2\right\}\right\}$. 记 $0=\emptyset$, $a=\left\{1\right\}$, $b=\left\{2\right\}$, $c=\left\{1,2\right\}$. 由上面的论证, 各元素均以自身为逆元. 由对称差定义 (幂集,指示函数与对称差) 逐项计算 $a\triangle{}b=\left\{1,2\right\}=c$, $a\triangle{}c=\left\{2\right\}=b$, $b\triangle{}c=\left\{1\right\}=a$, 得群表
 
@@ -72,7 +72,7 @@ c&c&b&a&0
 \end{array}
 $$
 
-此即克莱因四元群.
+此即 Klein 四元群.
 
 $\blacksquare$
 
@@ -126,13 +126,13 @@ $$
 
 故 $T_{\left(A^{-1},-A^{-1}\beta\right)}\circ{}T_{\left(A,\beta\right)}=T_{\left(I,0\right)}=T_{\left(A,\beta\right)}\circ{}T_{\left(A^{-1},-A^{-1}\beta\right)}$. 依据**定义 1.1.10 (逆元)**, $T_{\left(A^{-1},-A^{-1}\beta\right)}$ 是 $T_{\left(A,\beta\right)}$ 的逆元.
 
-由封闭性,结合律,幺元,逆元全部成立, 依据**定义 1.1.14 (群与阿贝尔群)**, $\mathrm{Aff}\left(n,\mathbb{R}\right)$ 关于映射的复合构成群.
+由封闭性,结合律,幺元,逆元全部成立, 依据**定义 1.1.14 (群与 Abel 群)**, $\mathrm{Aff}\left(n,\mathbb{R}\right)$ 关于映射的复合构成群.
 
 $\blacksquare$
 
 ## 1.1-20
 
-设 $S$ 是所有数论函数 (即 $\mathbb{N}^*\to\mathbb{C}$ 的映射) 的全体. 对 $f,g\in{}S$, 定义狄利克雷卷积为
+设 $S$ 是所有数论函数 (即 $\mathbb{N}^*\to\mathbb{C}$ 的映射) 的全体. 对 $f,g\in{}S$, 定义 Dirichlet 卷积为
 
 $$
 f*g\left(n\right)=\sum_{d\mid{}n}f\left(d\right)g\left(\frac{n}{d}\right)=\sum_{ab=n}f\left(a\right)g\left(b\right).
@@ -142,19 +142,19 @@ $$
 
 (2) 证明: $f$ 可逆当且仅当 $f\left(1\right)\ne0$;
 
-(3) 称 $f$ 为积性函数, 如果 $\left(m,n\right)=1$ 时有 $f\left(mn\right)=f\left(m\right)f\left(n\right)$, 证明: 所有非零积性函数的全体在运算 $*$ 下构成一个阿贝尔群;
+(3) 称 $f$ 为积性函数, 如果 $\left(m,n\right)=1$ 时有 $f\left(mn\right)=f\left(m\right)f\left(n\right)$, 证明: 所有非零积性函数的全体在运算 $*$ 下构成一个 Abel 群;
 
-(4) 称 $f$ 为完全积性函数, 如果对任意 $m,n\in\mathbb{N}^*$ 有 $f\left(mn\right)=f\left(m\right)f\left(n\right)$, 所有非零完全积性函数的全体在运算 $*$ 下是否构成一个阿贝尔群?
+(4) 称 $f$ 为完全积性函数, 如果对任意 $m,n\in\mathbb{N}^*$ 有 $f\left(mn\right)=f\left(m\right)f\left(n\right)$, 所有非零完全积性函数的全体在运算 $*$ 下是否构成一个 Abel 群?
 
 ### 解答 1.1-20
 
 (1) 证明 $\left(S,*\right)$ 是交换幺半群. 依据**定义 1.1.4 (半群与幺半群)**, 逐条验证.
 
-封闭性: 对任意 $f,g\in{}S$, 由数论函数与狄利克雷卷积, 对每个 $n\in\mathbb{N}^*$, $\left(f*g\right)\left(n\right)=\sum_{d\mid{}n}f\left(d\right)g\left(\frac{n}{d}\right)$ 是有限个复数的和, 故为 $\mathbb{C}$ 中的元素, 即 $f*g$ 是 $\mathbb{N}^*\to\mathbb{C}$ 的映射, 故 $f*g\in{}S$.
+封闭性: 对任意 $f,g\in{}S$, 由数论函数与 Dirichlet 卷积, 对每个 $n\in\mathbb{N}^*$, $\left(f*g\right)\left(n\right)=\sum_{d\mid{}n}f\left(d\right)g\left(\frac{n}{d}\right)$ 是有限个复数的和, 故为 $\mathbb{C}$ 中的元素, 即 $f*g$ 是 $\mathbb{N}^*\to\mathbb{C}$ 的映射, 故 $f*g\in{}S$.
 
-交换性: 对任意 $f,g\in{}S$ 与 $n\in\mathbb{N}^*$, 由数论函数与狄利克雷卷积, $\left(f*g\right)\left(n\right)=\sum_{ab=n}f\left(a\right)g\left(b\right)$. 交换求和指标 $a,b$ 得 $\sum_{ab=n}f\left(a\right)g\left(b\right)=\sum_{ba=n}g\left(b\right)f\left(a\right)=\left(g*f\right)\left(n\right)$. 故 $f*g=g*f$, 即 $*$ 满足交换律.
+交换性: 对任意 $f,g\in{}S$ 与 $n\in\mathbb{N}^*$, 由数论函数与 Dirichlet 卷积, $\left(f*g\right)\left(n\right)=\sum_{ab=n}f\left(a\right)g\left(b\right)$. 交换求和指标 $a,b$ 得 $\sum_{ab=n}f\left(a\right)g\left(b\right)=\sum_{ba=n}g\left(b\right)f\left(a\right)=\left(g*f\right)\left(n\right)$. 故 $f*g=g*f$, 即 $*$ 满足交换律.
 
-结合律: 对任意 $f,g,h\in{}S$ 与 $n\in\mathbb{N}^*$, 由数论函数与狄利克雷卷积及有限和可重排,
+结合律: 对任意 $f,g,h\in{}S$ 与 $n\in\mathbb{N}^*$, 由数论函数与 Dirichlet 卷积及有限和可重排,
 
 $$
 \left(\left(f*g\right)*h\right)\left(n\right)=\sum_{d\mid{}n}\left(f*g\right)\left(d\right)h\left(\frac{n}{d}\right)=\sum_{aby=n}f\left(a\right)g\left(b\right)h\left(y\right),
@@ -168,7 +168,7 @@ $$
 
 两者同为三重和 $\sum_{aby=n}f\left(a\right)g\left(b\right)h\left(y\right)$, 故 $\left(f*g\right)*h=f*\left(g*h\right)$, 即 $*$ 满足结合律.
 
-幺元: 由数论函数与狄利克雷卷积, $e\left(1\right)=1$ 且 $n>1$ 时 $e\left(n\right)=0$, 故 $e\in{}S$. 对任意 $f\in{}S$ 与 $n\in\mathbb{N}^*$, $\left(e*f\right)\left(n\right)=\sum_{d\mid{}n}e\left(d\right)f\left(\frac{n}{d}\right)$. 因 $e\left(d\right)=0$ 除非 $d=1$, 故 $\left(e*f\right)\left(n\right)=e\left(1\right)f\left(n\right)=f\left(n\right)$, 即 $e*f=f$; 同理 $f*e=f$. 故 $e$ 是幺元.
+幺元: 由数论函数与 Dirichlet 卷积, $e\left(1\right)=1$ 且 $n>1$ 时 $e\left(n\right)=0$, 故 $e\in{}S$. 对任意 $f\in{}S$ 与 $n\in\mathbb{N}^*$, $\left(e*f\right)\left(n\right)=\sum_{d\mid{}n}e\left(d\right)f\left(\frac{n}{d}\right)$. 因 $e\left(d\right)=0$ 除非 $d=1$, 故 $\left(e*f\right)\left(n\right)=e\left(1\right)f\left(n\right)=f\left(n\right)$, 即 $e*f=f$; 同理 $f*e=f$. 故 $e$ 是幺元.
 
 由封闭性,交换性,结合律,幺元全部成立, 依据**定义 1.1.4 (半群与幺半群)**, $\left(S,*\right)$ 是交换幺半群.
 
@@ -176,7 +176,7 @@ $$
 
 必要性: 若 $f$ 可逆, 由**定义 1.1.10 (逆元)**, 存在 $g\in{}S$ 使 $f*g=e$. 则 $\left(f*g\right)\left(1\right)=\sum_{d\mid1}f\left(d\right)g\left(\frac{1}{d}\right)=f\left(1\right)g\left(1\right)$, 而 $e\left(1\right)=1$, 故 $f\left(1\right)g\left(1\right)=1$, 于是 $f\left(1\right)\ne0$.
 
-充分性: 设 $f\left(1\right)\ne0$. 由数论函数与狄利克雷卷积归纳构造 $g\in{}S$: 令 $g\left(1\right)=f\left(1\right)^{-1}$; 对 $n>1$, 要求 $\left(f*g\right)\left(n\right)=0$, 即
+充分性: 设 $f\left(1\right)\ne0$. 由数论函数与 Dirichlet 卷积归纳构造 $g\in{}S$: 令 $g\left(1\right)=f\left(1\right)^{-1}$; 对 $n>1$, 要求 $\left(f*g\right)\left(n\right)=0$, 即
 
 $$
 f\left(1\right)g\left(n\right)+\sum_{\substack{d\mid{}n\\d>1}}f\left(d\right)g\left(\frac{n}{d}\right)=0,
@@ -190,7 +190,7 @@ $$
 
 右端只涉及下标 $\frac{n}{d}<{}n$ (因 $d>1$) 处已定义的 $g$, 故可递归定义出 $g\in{}S$, 且使 $\left(f*g\right)\left(1\right)=f\left(1\right)g\left(1\right)=1=e\left(1\right)$, 对 $n>1$ 有 $\left(f*g\right)\left(n\right)=0=e\left(n\right)$, 即 $f*g=e$. 依据**定义 1.1.10 (逆元)**, $f$ 可逆.
 
-(3) 证明非零积性函数全体 $F$ 在 $*$ 下构成阿贝尔群.
+(3) 证明非零积性函数全体 $F$ 在 $*$ 下构成 Abel 群.
 
 先证 $F$ 中元素满足 $f\left(1\right)=1$. 对 $f\in{}F$, 因 $f\ne0$, 存在 $m\in\mathbb{N}^*$ 使 $f\left(m\right)\ne0$. 因 $\left(1,1\right)=1$, 由积性 (积性函数与完全积性函数), $f\left(1\right)=f\left(1\cdot1\right)=f\left(1\right)f\left(1\right)$, 故 $f\left(1\right)=0$ 或 $1$. 若 $f\left(1\right)=0$, 则 $f\left(m\right)=f\left(1\cdot{}m\right)=f\left(1\right)f\left(m\right)=0$, 与 $f\left(m\right)\ne0$ 矛盾. 故 $f\left(1\right)=1\ne0$.
 
@@ -202,7 +202,7 @@ $$
 
 即 $f*g$ 是积性函数. 又 $\left(f*g\right)\left(1\right)=f\left(1\right)g\left(1\right)=1\ne0$, 故 $f*g\ne0$, 于是 $f*g\in{}F$.
 
-幺元: 由数论函数与狄利克雷卷积, $e\left(1\right)=1$ 且 $n>1$ 时 $e\left(n\right)=0$. 对 $\left(m,n\right)=1$, 若 $mn=1$ 则 $m=n=1$; 否则 $mn>1$, $e\left(mn\right)=0$, 而 $e\left(m\right)e\left(n\right)=0$ (因 $m,n$ 至少其一 $>1$), 故 $e$ 是积性函数. 又 $e\left(1\right)=1\ne0$, 故 $e\in{}F$.
+幺元: 由数论函数与 Dirichlet 卷积, $e\left(1\right)=1$ 且 $n>1$ 时 $e\left(n\right)=0$. 对 $\left(m,n\right)=1$, 若 $mn=1$ 则 $m=n=1$; 否则 $mn>1$, $e\left(mn\right)=0$, 而 $e\left(m\right)e\left(n\right)=0$ (因 $m,n$ 至少其一 $>1$), 故 $e$ 是积性函数. 又 $e\left(1\right)=1\ne0$, 故 $e\in{}F$.
 
 逆元: 对 $f\in{}F$, 由 (2) 及 $f\left(1\right)=1\ne0$, $f$ 在 $S$ 中可逆, 设 $f*g=e$. 下面用强归纳证明 $g$ 是积性函数: 对 $\left(m,n\right)=1$, 设对所有 $\left(k,l\right)=1$ 且 $kl<{}mn$ 已证 $g\left(kl\right)=g\left(k\right)g\left(l\right)$, 证明 $g\left(mn\right)=g\left(m\right)g\left(n\right)$. 因 $mn>1$, $\left(f*g\right)\left(mn\right)=0$, 由互素因子的唯一分解与 $f$ 的积性,
 
@@ -220,15 +220,15 @@ $$
 
 交换性: 由 (1), $*$ 满足交换律.
 
-由封闭性,幺元,逆元,交换性全部成立, 依据**定义 1.1.14 (群与阿贝尔群)**, $F$ 在 $*$ 下构成阿贝尔群.
+由封闭性,幺元,逆元,交换性全部成立, 依据**定义 1.1.14 (群与 Abel 群)**, $F$ 在 $*$ 下构成 Abel 群.
 
-(4) 结论: 不构成. 事实上, 非零完全积性函数的全体在 $*$ 下不封闭. 取 $f\left(n\right)=1$ (常数函数), 对任意 $m,n\in\mathbb{N}^*$ 有 $f\left(mn\right)=1=f\left(m\right)f\left(n\right)$, 故 $f$ 是完全积性的, 且 $f\ne0$. 由数论函数与狄利克雷卷积,
+(4) 结论: 不构成. 事实上, 非零完全积性函数的全体在 $*$ 下不封闭. 取 $f\left(n\right)=1$ (常数函数), 对任意 $m,n\in\mathbb{N}^*$ 有 $f\left(mn\right)=1=f\left(m\right)f\left(n\right)$, 故 $f$ 是完全积性的, 且 $f\ne0$. 由数论函数与 Dirichlet 卷积,
 
 $$
 \left(f*f\right)\left(n\right)=\sum_{d\mid{}n}1=\tau\left(n\right),
 $$
 
-其中 $\tau\left(n\right)$ 为 $n$ 的正因子个数. 取 $n=2$, 则由正因子个数函数, $\tau\left(2\right)=2$, $\tau\left(4\right)=3$. 于是 $\tau\left(2\cdot2\right)=\tau\left(4\right)=3\ne4=\tau\left(2\right)\tau\left(2\right)$, 即 $\tau$ 不是完全积性函数. 故 $f*f=\tau$ 不是完全积性函数, 即 $f*f$ 不属于非零完全积性函数全体. 因此该集合对 $*$ 不封闭, 不构成阿贝尔群.
+其中 $\tau\left(n\right)$ 为 $n$ 的正因子个数. 取 $n=2$, 则由正因子个数函数, $\tau\left(2\right)=2$, $\tau\left(4\right)=3$. 于是 $\tau\left(2\cdot2\right)=\tau\left(4\right)=3\ne4=\tau\left(2\right)\tau\left(2\right)$, 即 $\tau$ 不是完全积性函数. 故 $f*f=\tau$ 不是完全积性函数, 即 $f*f$ 不属于非零完全积性函数全体. 因此该集合对 $*$ 不封闭, 不构成 Abel 群.
 
 $\blacksquare$
 
@@ -336,7 +336,7 @@ $$
 \left|H_{1}H_{2}\right|=\frac{\left|H_{1}\right|\left|H_{2}\right|}{\left|H_{1}\cap{}H_{2}\right|}.
 $$
 
-由**定理 1.2.22 (拉格朗日定理)**, $\left|H_{1}\right|=\frac{\left|G\right|}{\left[G:H_{1}\right]}$, $\left|H_{2}\right|=\frac{\left|G\right|}{\left[G:H_{2}\right]}$, 且
+由**定理 1.2.22 (Lagrange 定理)**, $\left|H_{1}\right|=\frac{\left|G\right|}{\left[G:H_{1}\right]}$, $\left|H_{2}\right|=\frac{\left|G\right|}{\left[G:H_{2}\right]}$, 且
 
 $$
 \left|H_{1}\cap{}H_{2}\right|=\frac{\left|G\right|}{\left[G:H_{1}\cap{}H_{2}\right]}=\frac{\left|G\right|}{\left[G:H_{1}\right]\left[G:H_{2}\right]}.

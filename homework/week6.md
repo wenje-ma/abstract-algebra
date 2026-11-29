@@ -1,8 +1,8 @@
 # week6
 
-> **定理 1.10.10 (西罗第三定理)**
+> **定理 1.10.10 (Sylow 第三定理)**
 > 
-> 设 $G$ 的西罗 $p$-子群的个数为 $n_{p}$, 则 (1) $G$ 的西罗 $p$-子群 $P\triangleleft{}G$ 当且仅当 $n_{p}=1$; (2) $n_{p}\mid{}m$ 且 $n_{p}\equiv1\pmod{p}$, 其中 $\left|G\right|=p^{l}m$, $\left(p,m\right)=1$. $\left(e+x\right)^{-1}=e-x+x^{2}-\cdots+\left(-1\right)^{m-1}x^{m-1}$. $\left(a-b\right)^{n}=\sum_{k=0}^{n}\binom{n}{k}a^{k}\left(-b\right)^{n-k}$, 且 $R$ 交换保证各项可以合并.
+> 设 $G$ 的 Sylow $p$-子群的个数为 $n_{p}$, 则 (1) $G$ 的 Sylow $p$-子群 $P\triangleleft{}G$ 当且仅当 $n_{p}=1$; (2) $n_{p}\mid{}m$ 且 $n_{p}\equiv1\pmod{p}$, 其中 $\left|G\right|=p^{l}m$, $\left(p,m\right)=1$. $\left(e+x\right)^{-1}=e-x+x^{2}-\cdots+\left(-1\right)^{m-1}x^{m-1}$. $\left(a-b\right)^{n}=\sum_{k=0}^{n}\binom{n}{k}a^{k}\left(-b\right)^{n-k}$, 且 $R$ 交换保证各项可以合并.
 
 > **定义 2.1.1 (环)**
 > 
@@ -286,13 +286,13 @@ $$
 
 $N\left(\alpha\right)=0$ 当且仅当 $a^{2}+b^{2}+c^{2}+d^{2}=0$, 当且仅当 $a=b=c=d=0$, 即 $\alpha=0$. 故 (1) 得证.
 
-第 (2) 部分. 把 $\alpha,\beta$ 看成 $\mathbb{R}^{4}$ 中的向量, 由欧氏范数的三角不等式, $N\left(\alpha\right)=\left\|\alpha\right\|^{2}$, 于是
+第 (2) 部分. 把 $\alpha,\beta$ 看成 $\mathbb{R}^{4}$ 中的向量, 由 Euclid 范数的三角不等式, $N\left(\alpha\right)=\left\|\alpha\right\|^{2}$, 于是
 
 $$
 \sqrt{N\left(\alpha+\beta\right)}=\left\|\alpha+\beta\right\|\le\left\|\alpha\right\|+\left\|\beta\right\|=\sqrt{N\left(\alpha\right)}+\sqrt{N\left(\beta\right)}.
 $$
 
-且等号成立当且仅当 $\alpha,\beta$ 实线性相关 (由欧氏范数的三角不等式). 故 (2) 得证.
+且等号成立当且仅当 $\alpha,\beta$ 实线性相关 (由 Euclid 范数的三角不等式). 故 (2) 得证.
 
 第 (3) 部分. 对 $\lambda\in\mathbb{R}$, $\lambda\alpha=\lambda{}a+\lambda{}b\,i+\lambda{}c\,j+\lambda{}d\,k$, 由四元数与共轭,
 

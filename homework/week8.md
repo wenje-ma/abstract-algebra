@@ -26,7 +26,7 @@
 
 ## 2.7-7
 
-证明 $\mathbb{Z}\left[\frac{1+\sqrt{-3}}{2}\right]$ 是欧几里得环.
+证明 $\mathbb{Z}\left[\frac{1+\sqrt{-3}}{2}\right]$ 是 Euclid 环.
 
 ### 解答 2.7-7
 
@@ -36,7 +36,7 @@ $$
 N\left(a+b\omega\right)=\left(a+b\omega\right)\left(a+b\overline\omega\right)=a^{2}+ab\left(\omega+\overline\omega\right)+b^{2}\omega\overline\omega=a^{2}+ab+b^{2},
 $$
 
-它是正定二次型且乘性. 下面验证在映射 $\delta=N$ 下 $R$ 满足**定义 2.7.9 (欧几里得环)** 的带余除法.
+它是正定二次型且乘性. 下面验证在映射 $\delta=N$ 下 $R$ 满足**定义 2.7.9 (Euclid 环)** 的带余除法.
 
 任取 $\alpha,\beta\in{}R$, $\beta\ne0$. 在 $\mathbb{Q}\left(\sqrt{-3}\right)$ 中作除法: $\frac{\alpha}{\beta}=x+y\omega$, 其中 $x,y\in\mathbb{Q}$. 取整数 $m,n$ 分别为 $x,y$ 的最近整数, 即 $\left|x-m\right|\le\frac12$, $\left|y-n\right|\le\frac12$. 令 $q=m+n\omega\in{}R$, $r=\alpha-q\beta$. 则
 
@@ -56,19 +56,19 @@ $$
 N\left(r\right)\le\frac34\,N\left(\beta\right)<{}N\left(\beta\right).
 $$
 
-于是 $\alpha=q\beta+r$ 且 $r=0$ 或 $N\left(r\right)<{}N\left(\beta\right)$. 由**定义 2.7.9 (欧几里得环)**, $R=\mathbb{Z}\left[\frac{1+\sqrt{-3}}{2}\right]$ 是欧几里得环.
+于是 $\alpha=q\beta+r$ 且 $r=0$ 或 $N\left(r\right)<{}N\left(\beta\right)$. 由**定义 2.7.9 (Euclid 环)**, $R=\mathbb{Z}\left[\frac{1+\sqrt{-3}}{2}\right]$ 是 Euclid 环.
 
 $\blacksquare$
 
 ## 2.7-11
 
-证明 $\mathbb{Z}\left[\sqrt{-6}\right]$ 不是欧几里得环.
+证明 $\mathbb{Z}\left[\sqrt{-6}\right]$ 不是 Euclid 环.
 
 ### 解答 2.7-11
 
 记 $R=\mathbb{Z}\left[\sqrt{-6}\right]$. 对 $\alpha=a+b\sqrt{-6}\in{}R$ 由代数整数环的范数 定义范数 $N\left(\alpha\right)=a^{2}+6b^{2}$, 它是乘性函数. 先确定 $R$ 的单位: 若 $\alpha$ 为单位, 则 $N\left(\alpha\right)=1$, 即 $a^{2}+6b^{2}=1$; 由此 $b=0$, $a=\pm1$. 故 $R$ 的单位只有 $\pm1$.
 
-反证. 假设 $\left(R,\delta\right)$ 是欧几里得环. 在 $R\setminus\left\{0,\pm1\right\}$ 中取一个使 $\delta\left(m\right)$ 最小的元素 $m$.
+反证. 假设 $\left(R,\delta\right)$ 是 Euclid 环. 在 $R\setminus\left\{0,\pm1\right\}$ 中取一个使 $\delta\left(m\right)$ 最小的元素 $m$.
 
 对 $a=2$, $b=m$ 作带余除法: $2=qm+r$, 其中 $r=0$ 或 $\delta\left(r\right)<\delta\left(m\right)$. 由 $m$ 的最小性, 后一情形只可能有 $r=\pm1$ (非零且 $\delta\left(r\right)<\delta\left(m\right)$ 的元素只能是单位 $\pm1$). 故
 
@@ -90,19 +90,19 @@ $$
 
 若 $m=\pm3$, 同理比较 $\sqrt{-6}$ 的系数得 $3b'=1$, 即 $b'=\frac13\notin\mathbb{Z}$, 矛盾.
 
-两种情形均矛盾, 故不存在这样的欧几里得映射 $\delta$. 由**定义 2.7.9 (欧几里得环)**, $R=\mathbb{Z}\left[\sqrt{-6}\right]$ 不是欧几里得环.
+两种情形均矛盾, 故不存在这样的 Euclid 映射 $\delta$. 由**定义 2.7.9 (Euclid 环)**, $R=\mathbb{Z}\left[\sqrt{-6}\right]$ 不是 Euclid 环.
 
 $\blacksquare$
 
 ## 2.7-14
 
-本题证明整环 $R=\mathbb{Z}\left[\frac{1+\sqrt{-19}}{2}\right]$ 是主理想整环但不是欧几里得环, 记 $\omega=\frac{1+\sqrt{-19}}{2}$.
+本题证明整环 $R=\mathbb{Z}\left[\frac{1+\sqrt{-19}}{2}\right]$ 是主理想整环但不是 Euclid 环, 记 $\omega=\frac{1+\sqrt{-19}}{2}$.
 
 (1) 证明 $R$ 中的单位只有 $1$ 和 $-1$;
 
 (2) 证明 $2$ 和 $3$ 是 $R$ 中的不可约元素;
 
-(3) 证明 $R$ 不是欧几里得环 (提示: 采用反证法. 如果 $\left(R,\delta\right)$ 是欧几里得环, 取定 $m\in{}R$ 满足 $m\ne0,\pm1$, $\delta\left(m\right)=\min\left\{\delta\left(a\right)\mid{}a\ne0,a\ne\pm1\right\}$. 先用 $m$ 除 $2$, 由此可证明 $m=\pm2$ 或 $\pm3$, 再用 $m$ 除 $\omega$, 就可导出矛盾);
+(3) 证明 $R$ 不是 Euclid 环 (提示: 采用反证法. 如果 $\left(R,\delta\right)$ 是 Euclid 环, 取定 $m\in{}R$ 满足 $m\ne0,\pm1$, $\delta\left(m\right)=\min\left\{\delta\left(a\right)\mid{}a\ne0,a\ne\pm1\right\}$. 先用 $m$ 除 $2$, 由此可证明 $m=\pm2$ 或 $\pm3$, 再用 $m$ 除 $\omega$, 就可导出矛盾);
 
 (4) 设 $I$ 为 $R$ 的非零理想, 取 $b\in{}I$ 满足 $\left|b\right|\le\left|c\right|$ 对一切 $c\in{}I$, 其中 $\left|\cdot\right|$ 表示复数的模长. 试证明: 对任意 $a\in{}I$, 存在 $q\in{}R$ 使得 $a-qb\in{}I$ 且 $\left|a-qb\right|<\left|b\right|$;
 
@@ -132,7 +132,7 @@ $$
 
 同理, 若 $3=\alpha\beta$ 为非平凡分解, 则 $N\left(\alpha\right)=3$, 而 $a^{2}+ab+5b^{2}=3$ 亦无整数解 (论证同上). 故 $3$ 不可约.
 
-第 (3) 部分. 反证. 设 $\left(R,\delta\right)$ 为欧几里得环, 取 $m\in{}R\setminus\left\{0,\pm1\right\}$ 使 $\delta\left(m\right)$ 最小. 对 $a=2$, $b=m$ 作带余除法: $2=qm+r$, 由 $m$ 的最小性得 $r\in\left\{0,\pm1\right\}$, 故 $qm\in\left\{1,2,3\right\}$. 取范数得 $N\left(q\right)N\left(m\right)\in\left\{1,4,9\right\}$.
+第 (3) 部分. 反证. 设 $\left(R,\delta\right)$ 为 Euclid 环, 取 $m\in{}R\setminus\left\{0,\pm1\right\}$ 使 $\delta\left(m\right)$ 最小. 对 $a=2$, $b=m$ 作带余除法: $2=qm+r$, 由 $m$ 的最小性得 $r\in\left\{0,\pm1\right\}$, 故 $qm\in\left\{1,2,3\right\}$. 取范数得 $N\left(q\right)N\left(m\right)\in\left\{1,4,9\right\}$.
 
 由第 (1) 部分的估计, $R$ 中大于 $1$ 的最小范数为 $4$ (对应 $\pm2$), 次小者为 $5$ (对应 $\omega$ 等, 因 $N\left(\omega\right)=5$). 因 $5$ 不整除 $1,4,9$ 中任何一个, $N\left(m\right)$ 只能为 $4$ 或 $9$, 且 $N\left(q\right)=1$. 故 $q=\pm1$, $m=\pm2$ 或 $m=\pm3$.
 
@@ -142,7 +142,7 @@ $$
 \pm2q'=\pm2a'\pm2b'\omega=\omega+r',
 $$
 
-比较 $\omega$ 的系数得 $2b'=1$, $b'=\frac12\notin\mathbb{Z}$, 矛盾. 若 $m=\pm3$, 同理比较 $\omega$ 的系数得 $3b'=1$, $b'=\frac13\notin\mathbb{Z}$, 矛盾. 故 $R$ 不是欧几里得环.
+比较 $\omega$ 的系数得 $2b'=1$, $b'=\frac12\notin\mathbb{Z}$, 矛盾. 若 $m=\pm3$, 同理比较 $\omega$ 的系数得 $3b'=1$, $b'=\frac13\notin\mathbb{Z}$, 矛盾. 故 $R$ 不是 Euclid 环.
 
 第 (4) 部分. 任取非零理想 $I$, 按复数模长取 $b\in{}I$ 使 $\left|b\right|$ 最小. 对任意 $a\in{}I$, 令
 
@@ -172,7 +172,7 @@ $$
 
 此时再对 $a$ 作处理: 因 $2a=q'b$ 且 $a\in{}I$, 由第 (5) 部分或再次应用上述论证于 $a$ (必要时反复除以 $2$), 最终可得到某个 $q\in{}R$ 使 $a-qb=0$, 即 $a\in\left(b\right)$. 故对任意 $a\in{}I$, 存在 $q\in{}R$ 使 $a-qb=0$ 且 $\left|a-qb\right|=0<\left|b\right|$, 满足第 (4) 部分要求.
 
-第 (7) 部分. 由第 (5)(6) 部分, 对任意 $a\in{}I$, 存在 $q\in{}R$ 使 $a=qb\in\left(b\right)$, 故 $I\subseteq\left(b\right)$. 又 $b\in{}I$ 且 $I$ 为理想, 故 $\left(b\right)\subseteq{}I$. 于是 $I=\left(b\right)$, 即 $R$ 的每个非零理想都是主理想 (零理想 $\left\{0\right\}$ 亦为主理想). 由**定义 2.7.1 (主理想整环)**, $R$ 是主理想整环. 结合第 (3) 部分, $R$ 是主理想整环但不是欧几里得环.
+第 (7) 部分. 由第 (5)(6) 部分, 对任意 $a\in{}I$, 存在 $q\in{}R$ 使 $a=qb\in\left(b\right)$, 故 $I\subseteq\left(b\right)$. 又 $b\in{}I$ 且 $I$ 为理想, 故 $\left(b\right)\subseteq{}I$. 于是 $I=\left(b\right)$, 即 $R$ 的每个非零理想都是主理想 (零理想 $\left\{0\right\}$ 亦为主理想). 由**定义 2.7.1 (主理想整环)**, $R$ 是主理想整环. 结合第 (3) 部分, $R$ 是主理想整环但不是 Euclid 环.
 
 $\blacksquare$
 
