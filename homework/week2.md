@@ -242,7 +242,7 @@ $\blacksquare$
 
 因此 $d=mn$, 即 $\left(\overline{1},\overline{1}\right)$ 的阶为 $mn$.
 
-于是 $\left\langle\left(\overline{1},\overline{1}\right)\right\rangle$ 是 $\mathbb{Z}_m\times\mathbb{Z}_n$ 的 $mn$ 阶循环子群. 而 $\left|\mathbb{Z}_m\times\mathbb{Z}_n\right|=\left|\mathbb{Z}_m\right|\left|\mathbb{Z}_n\right|=mn$, 故 $\mathbb{Z}_m\times\mathbb{Z}_n=\left\langle\left(\overline{1},\overline{1}\right)\right\rangle$, 即 $\mathbb{Z}_m\times\mathbb{Z}_n$ 是 $mn$ 阶循环群.
+于是 $\left\lang\left(\overline{1},\overline{1}\right)\right\rang$ 是 $\mathbb{Z}_m\times\mathbb{Z}_n$ 的 $mn$ 阶循环子群. 而 $\left|\mathbb{Z}_m\times\mathbb{Z}_n\right|=\left|\mathbb{Z}_m\right|\left|\mathbb{Z}_n\right|=mn$, 故 $\mathbb{Z}_m\times\mathbb{Z}_n=\left\lang\left(\overline{1},\overline{1}\right)\right\rang$, 即 $\mathbb{Z}_m\times\mathbb{Z}_n$ 是 $mn$ 阶循环群.
 
 由**定理 1.5.5 (循环群的分类)**, 阶相同的循环群同构, 故 $\mathbb{Z}_m\times\mathbb{Z}_n\cong\mathbb{Z}_{mn}$.
 
@@ -256,7 +256,7 @@ $\blacksquare$
 
 设 $G$ 是 $n$ 阶群, 且对 $n$ 的每个因子 $d$ 都存在唯一的 $d$ 阶子群, 记为 $H_d$. 对每个 $d\mid{}n$, 令 $f\left(d\right)$ 为 $G$ 中阶恰为 $d$ 的元素的个数.
 
-断言: $f\left(d\right)$ 要么为 $0$, 要么为 $\varphi\left(d\right)$. 若 $f\left(d\right)=0$, 断言显然. 若 $f\left(d\right)>0$, 取 $a\in{}G$ 使 $a$ 的阶为 $d$, 则 $\left\langle{}a\right\rangle$ 是 $G$ 的 $d$ 阶子群; 由唯一性, $\left\langle{}a\right\rangle=H_d$, 故 $H_d$ 是 $d$ 阶循环群. 对 $G$ 中任意 $d$ 阶元 $b$, $\left\langle{}b\right\rangle$ 也是 $G$ 的 $d$ 阶子群, 由唯一性 $\left\langle{}b\right\rangle=H_d$, 故 $b$ 是 $d$ 阶循环群 $H_d$ 的生成元. 由循环群的生成元个数, $d$ 阶循环群中恰有 $\varphi\left(d\right)$ 个生成元, 故 $f\left(d\right)=\varphi\left(d\right)$. 断言得证.
+断言: $f\left(d\right)$ 要么为 $0$, 要么为 $\varphi\left(d\right)$. 若 $f\left(d\right)=0$, 断言显然. 若 $f\left(d\right)>0$, 取 $a\in{}G$ 使 $a$ 的阶为 $d$, 则 $\left\lang{}a\right\rang$ 是 $G$ 的 $d$ 阶子群; 由唯一性, $\left\lang{}a\right\rang=H_d$, 故 $H_d$ 是 $d$ 阶循环群. 对 $G$ 中任意 $d$ 阶元 $b$, $\left\lang{}b\right\rang$ 也是 $G$ 的 $d$ 阶子群, 由唯一性 $\left\lang{}b\right\rang=H_d$, 故 $b$ 是 $d$ 阶循环群 $H_d$ 的生成元. 由循环群的生成元个数, $d$ 阶循环群中恰有 $\varphi\left(d\right)$ 个生成元, 故 $f\left(d\right)=\varphi\left(d\right)$. 断言得证.
 
 于是对每个 $d\mid{}n$, 有 $f\left(d\right)\le\varphi\left(d\right)$.
 
@@ -274,6 +274,6 @@ $$
 
 因对每个 $d\mid{}n$ 都有 $f\left(d\right)\le\varphi\left(d\right)$, 而两和相等, 故对每个 $d\mid{}n$ 必有 $f\left(d\right)=\varphi\left(d\right)$.
 
-特别地, $f\left(n\right)=\varphi\left(n\right)>0$, 故 $G$ 中存在 $n$ 阶元 $a$, 从而 $\left\langle{}a\right\rangle$ 是 $G$ 的 $n$ 阶子群, 而 $\left|G\right|=n$, 故 $G=\left\langle{}a\right\rangle$ 是循环群.
+特别地, $f\left(n\right)=\varphi\left(n\right)>0$, 故 $G$ 中存在 $n$ 阶元 $a$, 从而 $\left\lang{}a\right\rang$ 是 $G$ 的 $n$ 阶子群, 而 $\left|G\right|=n$, 故 $G=\left\lang{}a\right\rang$ 是循环群.
 
 $\blacksquare$

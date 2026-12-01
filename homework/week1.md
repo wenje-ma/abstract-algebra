@@ -246,41 +246,41 @@ $\blacksquare$
 
 (2) 证明 $S,T,R,U$ 中任两个都生成 $SL\left(2,\mathbb{Z}\right)$. 首先验证 $S,T,R,U\in{}SL\left(2,\mathbb{Z}\right)$: 各矩阵的元素均为整数, 且直接计算得 $\left|S\right|=\left|T\right|=\left|R\right|=\left|U\right|=1$.
 
-先证 $\left\langle{}S,T\right\rangle=SL\left(2,\mathbb{Z}\right)$. 对任意 $A=\begin{bmatrix}a&b\\c&d\end{bmatrix}\in{}SL\left(2,\mathbb{Z}\right)$, 由初等行变换与辗转相除法, 反复用左乘 $T^{k}$ 与 $U^{k}$ (即两类初等行变换) 配合辗转相除法可将 $A$ 化为对角矩阵; 又因 $\left|A\right|=1$ 且初等变换不改变行列式的绝对值, 所得对角矩阵的对角元必为 $\pm1$ 且乘积为 $\pm1$. 再由 $S^{2}=-I$ 可将 $-I$ 表出, 从而 $A$ 可由 $S,T$ 化为单位矩阵 $I$. 反之 $S,T\in{}SL\left(2,\mathbb{Z}\right)$, 故 $\left\langle{}S,T\right\rangle=SL\left(2,\mathbb{Z}\right)$.
+先证 $\left\lang{}S,T\right\rang=SL\left(2,\mathbb{Z}\right)$. 对任意 $A=\begin{bmatrix}a&b\\c&d\end{bmatrix}\in{}SL\left(2,\mathbb{Z}\right)$, 由初等行变换与辗转相除法, 反复用左乘 $T^{k}$ 与 $U^{k}$ (即两类初等行变换) 配合辗转相除法可将 $A$ 化为对角矩阵; 又因 $\left|A\right|=1$ 且初等变换不改变行列式的绝对值, 所得对角矩阵的对角元必为 $\pm1$ 且乘积为 $\pm1$. 再由 $S^{2}=-I$ 可将 $-I$ 表出, 从而 $A$ 可由 $S,T$ 化为单位矩阵 $I$. 反之 $S,T\in{}SL\left(2,\mathbb{Z}\right)$, 故 $\left\lang{}S,T\right\rang=SL\left(2,\mathbb{Z}\right)$.
 
-下面证明其余各对生成的子群都等于 $\left\langle{}S,T\right\rangle$.
+下面证明其余各对生成的子群都等于 $\left\lang{}S,T\right\rang$.
 
-$\left\langle{}S,R\right\rangle$ 与 $\left\langle{}T,R\right\rangle$. 直接计算
+$\left\lang{}S,R\right\rang$ 与 $\left\lang{}T,R\right\rang$. 直接计算
 
 $$
 ST=\begin{bmatrix}0&-1\\1&0\end{bmatrix}\begin{bmatrix}1&1\\0&1\end{bmatrix}=\begin{bmatrix}0&-1\\1&1\end{bmatrix}=R.
 $$
 
-故 $R=ST$, 即 $R\in\left\langle{}S,T\right\rangle$, 且 $T=S^{-1}R\in\left\langle{}S,R\right\rangle$, $S=RT^{-1}\in\left\langle{}T,R\right\rangle$. 于是 $\left\langle{}S,R\right\rangle\supseteq\left\langle{}S,T\right\rangle$ 且 $\left\langle{}T,R\right\rangle\supseteq\left\langle{}S,T\right\rangle$; 又 $S,T$ 是 $S,R$ (或 $T,R$) 的表达式中出现的矩阵, 反包含显然, 故 $\left\langle{}S,R\right\rangle=\left\langle{}T,R\right\rangle=\left\langle{}S,T\right\rangle=SL\left(2,\mathbb{Z}\right)$.
+故 $R=ST$, 即 $R\in\left\lang{}S,T\right\rang$, 且 $T=S^{-1}R\in\left\lang{}S,R\right\rang$, $S=RT^{-1}\in\left\lang{}T,R\right\rang$. 于是 $\left\lang{}S,R\right\rang\supseteq\left\lang{}S,T\right\rang$ 且 $\left\lang{}T,R\right\rang\supseteq\left\lang{}S,T\right\rang$; 又 $S,T$ 是 $S,R$ (或 $T,R$) 的表达式中出现的矩阵, 反包含显然, 故 $\left\lang{}S,R\right\rang=\left\lang{}T,R\right\rang=\left\lang{}S,T\right\rang=SL\left(2,\mathbb{Z}\right)$.
 
-$\left\langle{}S,U\right\rangle$. 计算 $S^{-1}TS$:
+$\left\lang{}S,U\right\rang$. 计算 $S^{-1}TS$:
 
 $$
 S^{-1}TS=\begin{bmatrix}0&1\\-1&0\end{bmatrix}\begin{bmatrix}1&1\\0&1\end{bmatrix}\begin{bmatrix}0&-1\\1&0\end{bmatrix}=\begin{bmatrix}1&0\\-1&1\end{bmatrix}=U^{-1}.
 $$
 
-故 $T=SU^{-1}S^{-1}\in\left\langle{}S,U\right\rangle$, 于是 $\left\langle{}S,U\right\rangle\supseteq\left\langle{}S,T\right\rangle$. 又 $U=S^{-1}T^{-1}S\in\left\langle{}S,T\right\rangle$, 故 $\left\langle{}S,U\right\rangle\subseteq\left\langle{}S,T\right\rangle$. 因此 $\left\langle{}S,U\right\rangle=\left\langle{}S,T\right\rangle=SL\left(2,\mathbb{Z}\right)$.
+故 $T=SU^{-1}S^{-1}\in\left\lang{}S,U\right\rang$, 于是 $\left\lang{}S,U\right\rang\supseteq\left\lang{}S,T\right\rang$. 又 $U=S^{-1}T^{-1}S\in\left\lang{}S,T\right\rang$, 故 $\left\lang{}S,U\right\rang\subseteq\left\lang{}S,T\right\rang$. 因此 $\left\lang{}S,U\right\rang=\left\lang{}S,T\right\rang=SL\left(2,\mathbb{Z}\right)$.
 
-$\left\langle{}T,U\right\rangle$. $T=\begin{bmatrix}1&1\\0&1\end{bmatrix}$, $U=\begin{bmatrix}1&0\\1&1\end{bmatrix}$ 正是初等行变换与辗转相除法中的两类初等变换矩阵, 由辗转相除法仅用这两类初等行变换即可将任一 $SL\left(2,\mathbb{Z}\right)$ 中元化为 $\pm{}I$, 故 $\left\langle{}T,U\right\rangle=SL\left(2,\mathbb{Z}\right)$.
+$\left\lang{}T,U\right\rang$. $T=\begin{bmatrix}1&1\\0&1\end{bmatrix}$, $U=\begin{bmatrix}1&0\\1&1\end{bmatrix}$ 正是初等行变换与辗转相除法中的两类初等变换矩阵, 由辗转相除法仅用这两类初等行变换即可将任一 $SL\left(2,\mathbb{Z}\right)$ 中元化为 $\pm{}I$, 故 $\left\lang{}T,U\right\rang=SL\left(2,\mathbb{Z}\right)$.
 
-$\left\langle{}R,U\right\rangle$. 由 $R=ST$ 得 $T=S^{-1}R$, 又 $U^{-1}=S^{-1}TS$, 代入得
+$\left\lang{}R,U\right\rang$. 由 $R=ST$ 得 $T=S^{-1}R$, 又 $U^{-1}=S^{-1}TS$, 代入得
 
 $$
 U^{-1}=S^{-1}\left(S^{-1}R\right)S=S^{-2}RS.
 $$
 
-因 $S^{2}=-I$, 故 $S^{-2}=\left(-I\right)^{-1}=-I$, 于是 $U^{-1}=-IRS=-RS$, 即 $S=-R^{-1}U^{-1}$. 直接计算 $R^{3}=\begin{bmatrix}-1&0\\0&-1\end{bmatrix}=-I$, 故 $-I=R^{3}\in\left\langle{}R,U\right\rangle$, 从而
+因 $S^{2}=-I$, 故 $S^{-2}=\left(-I\right)^{-1}=-I$, 于是 $U^{-1}=-IRS=-RS$, 即 $S=-R^{-1}U^{-1}$. 直接计算 $R^{3}=\begin{bmatrix}-1&0\\0&-1\end{bmatrix}=-I$, 故 $-I=R^{3}\in\left\lang{}R,U\right\rang$, 从而
 
 $$
-S=\left(-I\right)\left(-S\right)=\left(-I\right)\left(R^{-1}U^{-1}\right)=R^{3}R^{-1}U^{-1}=R^{2}U^{-1}\in\left\langle{}R,U\right\rangle.
+S=\left(-I\right)\left(-S\right)=\left(-I\right)\left(R^{-1}U^{-1}\right)=R^{3}R^{-1}U^{-1}=R^{2}U^{-1}\in\left\lang{}R,U\right\rang.
 $$
 
-于是 $T=S^{-1}R\in\left\langle{}R,U\right\rangle$, 故 $\left\langle{}R,U\right\rangle\supseteq\left\langle{}S,T\right\rangle$. 又 $R,U\in{}SL\left(2,\mathbb{Z}\right)$, 反包含 $\left\langle{}R,U\right\rangle\subseteq\left\langle{}S,T\right\rangle$ 显然. 因此 $\left\langle{}R,U\right\rangle=\left\langle{}S,T\right\rangle=SL\left(2,\mathbb{Z}\right)$.
+于是 $T=S^{-1}R\in\left\lang{}R,U\right\rang$, 故 $\left\lang{}R,U\right\rang\supseteq\left\lang{}S,T\right\rang$. 又 $R,U\in{}SL\left(2,\mathbb{Z}\right)$, 反包含 $\left\lang{}R,U\right\rang\subseteq\left\lang{}S,T\right\rang$ 显然. 因此 $\left\lang{}R,U\right\rang=\left\lang{}S,T\right\rang=SL\left(2,\mathbb{Z}\right)$.
 
 综上, $S,T,R,U$ 中任两个元素都生成 $SL\left(2,\mathbb{Z}\right)$.
 

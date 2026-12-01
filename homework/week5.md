@@ -106,9 +106,9 @@ $\blacksquare$
 
 排除 $n_{2}=15$. 若任意两个不同的 Sylow $2$-子群交为 $\left\{e\right\}$, 则每个 $4$ 阶 Sylow $2$-子群贡献 $3$ 个非单位元 (由$4$ 阶群是交换群 与 Sylow 子群与元素计数), 共 $15\times3=45$ 个 $2$ 阶或 $4$ 阶元, 加上 $24$ 个 $5$ 阶元, 总数 $45+24=69>60$, 矛盾. 故存在两个不同的 Sylow $2$-子群 $P,Q$ 使 $\left|P\cap{}Q\right|=2$.
 
-设 $P\cap{}Q=\left\langle{}x\right\rangle$, 其中 $x$ 为 $2$ 阶元. 因 $P,Q$ 均为 $4$ 阶群, 由$4$ 阶群是交换群 皆交换, 且 $x\in{}P\cap{}Q$, 故 $P,Q\subseteq{}N_{G}\left(\left\langle{}x\right\rangle\right)$. 又 $P\ne{}Q$, 故 $\left|N_{G}\left(\left\langle{}x\right\rangle\right)\right|>4$. 同时 $\left|N_{G}\left(\left\langle{}x\right\rangle\right)\right|\mid60$ 且被 $4$ 整除 (因含 $4$ 阶子群 $P$), 故只能为 $12,20$ 或 $60$. 若为 $60$, 则 $\left\langle{}x\right\rangle\triangleleft{}G$, 与 $G$ 单矛盾. 故 $\left|N_{G}\left(\left\langle{}x\right\rangle\right)\right|=12$ 或 $20$, 对应指数 $5$ 或 $3$.
+设 $P\cap{}Q=\left\lang{}x\right\rang$, 其中 $x$ 为 $2$ 阶元. 因 $P,Q$ 均为 $4$ 阶群, 由$4$ 阶群是交换群 皆交换, 且 $x\in{}P\cap{}Q$, 故 $P,Q\subseteq{}N_{G}\left(\left\lang{}x\right\rang\right)$. 又 $P\ne{}Q$, 故 $\left|N_{G}\left(\left\lang{}x\right\rang\right)\right|>4$. 同时 $\left|N_{G}\left(\left\lang{}x\right\rang\right)\right|\mid60$ 且被 $4$ 整除 (因含 $4$ 阶子群 $P$), 故只能为 $12,20$ 或 $60$. 若为 $60$, 则 $\left\lang{}x\right\rang\triangleleft{}G$, 与 $G$ 单矛盾. 故 $\left|N_{G}\left(\left\lang{}x\right\rang\right)\right|=12$ 或 $20$, 对应指数 $5$ 或 $3$.
 
-指数 $3$ 时, 由群在陪集空间上的作用, $G$ 左平移作用在 $3$ 个陪集上给出同态 $G\to{}S_3$, 与前述 $n_{2}=3$ 的矛盾相同, 故指数必为 $5$. 于是 $G$ 有指数 $5$ 的子群 $N_{G}\left(\left\langle{}x\right\rangle\right)$; 由群在陪集空间上的作用, $G$ 左平移作用在 $5$ 个陪集上给出同态 $G\to{}S_5$, 其核为正规子群且非 $G$, 因 $G$ 单故核为 $\left\{e\right\}$, 得单同态 $G\hookrightarrow{}S_5$. 如前所述, $S_5$ 的 $60$ 阶子群只能是 $A_5$, 故 $G\cong{}A_5$.
+指数 $3$ 时, 由群在陪集空间上的作用, $G$ 左平移作用在 $3$ 个陪集上给出同态 $G\to{}S_3$, 与前述 $n_{2}=3$ 的矛盾相同, 故指数必为 $5$. 于是 $G$ 有指数 $5$ 的子群 $N_{G}\left(\left\lang{}x\right\rang\right)$; 由群在陪集空间上的作用, $G$ 左平移作用在 $5$ 个陪集上给出同态 $G\to{}S_5$, 其核为正规子群且非 $G$, 因 $G$ 单故核为 $\left\{e\right\}$, 得单同态 $G\hookrightarrow{}S_5$. 如前所述, $S_5$ 的 $60$ 阶子群只能是 $A_5$, 故 $G\cong{}A_5$.
 
 $\blacksquare$
 

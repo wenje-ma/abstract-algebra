@@ -44,7 +44,7 @@
 
 设 $\left|G\right|=n$. 由题设, 对每个正整数 $d$, $G$ 中至多有一个 $d$ 阶子群 (若有两个 $d$ 阶子群, 则其阶相同, 与题设矛盾). 对每个 $d\mid{}n$, 令 $f\left(d\right)$ 为 $G$ 中阶恰为 $d$ 的元素的个数.
 
-断言: 对每个 $d\mid{}n$, $f\left(d\right)\le\varphi\left(d\right)$. 若 $f\left(d\right)=0$, 断言显然. 若 $f\left(d\right)>0$, 取 $a\in{}G$ 使 $a$ 的阶为 $d$, 则 $\left\langle{}a\right\rangle$ 是 $G$ 的 $d$ 阶循环子群. 由题设, $G$ 中至多有一个 $d$ 阶子群, 故 $G$ 中任意 $d$ 阶元 $b$ 都满足 $\left\langle{}b\right\rangle=\left\langle{}a\right\rangle$, 即 $b$ 是 $d$ 阶循环群 $\left\langle{}a\right\rangle$ 的生成元. 由循环群的生成元个数, $d$ 阶循环群中恰有 $\varphi\left(d\right)$ 个生成元, 故 $f\left(d\right)=\varphi\left(d\right)\le\varphi\left(d\right)$. 断言得证.
+断言: 对每个 $d\mid{}n$, $f\left(d\right)\le\varphi\left(d\right)$. 若 $f\left(d\right)=0$, 断言显然. 若 $f\left(d\right)>0$, 取 $a\in{}G$ 使 $a$ 的阶为 $d$, 则 $\left\lang{}a\right\rang$ 是 $G$ 的 $d$ 阶循环子群. 由题设, $G$ 中至多有一个 $d$ 阶子群, 故 $G$ 中任意 $d$ 阶元 $b$ 都满足 $\left\lang{}b\right\rang=\left\lang{}a\right\rang$, 即 $b$ 是 $d$ 阶循环群 $\left\lang{}a\right\rang$ 的生成元. 由循环群的生成元个数, $d$ 阶循环群中恰有 $\varphi\left(d\right)$ 个生成元, 故 $f\left(d\right)=\varphi\left(d\right)\le\varphi\left(d\right)$. 断言得证.
 
 由**定理 1.2.22 (Lagrange 定理)**, $G$ 中每个元素的阶都整除 $n$, 故 $G$ 中每个元素都恰好落入某个 $d\mid{}n$ 的计数 $f\left(d\right)$ 中, 即
 
@@ -60,7 +60,7 @@ $$
 
 上式两端相等, 故对每个 $d\mid{}n$ 必有 $f\left(d\right)=\varphi\left(d\right)$.
 
-特别地, $f\left(n\right)=\varphi\left(n\right)>0$, 故 $G$ 中存在 $n$ 阶元 $a$, 从而 $G=\left\langle{}a\right\rangle$ 是循环群.
+特别地, $f\left(n\right)=\varphi\left(n\right)>0$, 故 $G$ 中存在 $n$ 阶元 $a$, 从而 $G=\left\lang{}a\right\rang$ 是循环群.
 
 $\blacksquare$
 
@@ -69,22 +69,22 @@ $\blacksquare$
 证明:
 
 $$
-S_n=\left\langle\left(12\right),\left(13\right),\cdots,\left(1n\right)\right\rangle=\left\langle\left(12\right),\left(12\cdots{}n\right)\right\rangle,\quad{}A_n=\left\langle\left(123\right),\left(124\right),\cdots,\left(12n\right)\right\rangle.
+S_n=\left\lang\left(12\right),\left(13\right),\cdots,\left(1n\right)\right\rang=\left\lang\left(12\right),\left(12\cdots{}n\right)\right\rang,\quad{}A_n=\left\lang\left(123\right),\left(124\right),\cdots,\left(12n\right)\right\rang.
 $$
 
 ### 解答 1.6-5
 
-第一部分: 证明 $S_n=\left\langle\left(12\right),\left(13\right),\cdots,\left(1n\right)\right\rangle$. 由**命题 1.6.8**, $S_n$ 由所有对换生成. 对任意对换 $\left(ij\right)$, 其中 $i\ne1$, $j\ne1$, 由**定义 1.6.1 (轮换)**的共轭, 取 $\sigma=\left(1i\right)$, 有 $\left(1i\right)\left(1j\right)\left(1i\right)=\left(\sigma\left(1\right)\sigma\left(j\right)\right)=\left(i,j\right)=\left(ij\right)$. 故任意对换 $\left(ij\right)$ 都可由 $\left(12\right),\left(13\right),\cdots,\left(1n\right)$ 表出, 因此 $S_n\subseteq\left\langle\left(12\right),\left(13\right),\cdots,\left(1n\right)\right\rangle$; 反向包含显然, 故 $S_n=\left\langle\left(12\right),\left(13\right),\cdots,\left(1n\right)\right\rangle$.
+第一部分: 证明 $S_n=\left\lang\left(12\right),\left(13\right),\cdots,\left(1n\right)\right\rang$. 由**命题 1.6.8**, $S_n$ 由所有对换生成. 对任意对换 $\left(ij\right)$, 其中 $i\ne1$, $j\ne1$, 由**定义 1.6.1 (轮换)**的共轭, 取 $\sigma=\left(1i\right)$, 有 $\left(1i\right)\left(1j\right)\left(1i\right)=\left(\sigma\left(1\right)\sigma\left(j\right)\right)=\left(i,j\right)=\left(ij\right)$. 故任意对换 $\left(ij\right)$ 都可由 $\left(12\right),\left(13\right),\cdots,\left(1n\right)$ 表出, 因此 $S_n\subseteq\left\lang\left(12\right),\left(13\right),\cdots,\left(1n\right)\right\rang$; 反向包含显然, 故 $S_n=\left\lang\left(12\right),\left(13\right),\cdots,\left(1n\right)\right\rang$.
 
-第二部分: 证明 $S_n=\left\langle\left(12\right),\left(12\cdots{}n\right)\right\rangle$. 记 $\sigma=\left(12\cdots{}n\right)$. 由轮换的共轭, 对 $k=1,2,\cdots,n-1$,
+第二部分: 证明 $S_n=\left\lang\left(12\right),\left(12\cdots{}n\right)\right\rang$. 记 $\sigma=\left(12\cdots{}n\right)$. 由轮换的共轭, 对 $k=1,2,\cdots,n-1$,
 
 $$
 \sigma^{k-1}\left(12\right)\sigma^{-\left(k-1\right)}=\left(\sigma^{k-1}\left(1\right)\sigma^{k-1}\left(2\right)\right)=\left(k,k+1\right),
 $$
 
-故相邻对换 $\left(12\right),\left(23\right),\cdots,\left(n-1,n\right)$ 均属于 $\left\langle\left(12\right),\sigma\right\rangle$. 而相邻对换生成 $S_n$ (由**命题 1.6.8**, 任何对换 $\left(ij\right)$ 可表为相邻对换之积), 故 $S_n\subseteq\left\langle\left(12\right),\sigma\right\rangle$; 反向包含显然, 故 $S_n=\left\langle\left(12\right),\left(12\cdots{}n\right)\right\rangle$.
+故相邻对换 $\left(12\right),\left(23\right),\cdots,\left(n-1,n\right)$ 均属于 $\left\lang\left(12\right),\sigma\right\rang$. 而相邻对换生成 $S_n$ (由**命题 1.6.8**, 任何对换 $\left(ij\right)$ 可表为相邻对换之积), 故 $S_n\subseteq\left\lang\left(12\right),\sigma\right\rang$; 反向包含显然, 故 $S_n=\left\lang\left(12\right),\left(12\cdots{}n\right)\right\rang$.
 
-第三部分: 证明 $A_n=\left\langle\left(123\right),\left(124\right),\cdots,\left(12n\right)\right\rangle$. 由交错群由 3-轮换生成, $A_n$ 由所有 3-轮换生成. 下面证明任意 3-轮换都属于 $\left\langle\left(123\right),\left(124\right),\cdots,\left(12n\right)\right\rangle$.
+第三部分: 证明 $A_n=\left\lang\left(123\right),\left(124\right),\cdots,\left(12n\right)\right\rang$. 由交错群由 3-轮换生成, $A_n$ 由所有 3-轮换生成. 下面证明任意 3-轮换都属于 $\left\lang\left(123\right),\left(124\right),\cdots,\left(12n\right)\right\rang$.
 
 (1) 含 $1$ 和 $2$ 的 3-轮换即为 $\left(12k\right)$ 或其逆, 已在生成集中.
 
@@ -92,7 +92,7 @@ $$
 
 (3) 不含 $1$ 的 3-轮换 $\left(ijk\right)$: 由 (2), $\left(1ij\right)$ 与 $\left(1ik\right)$ 均属于生成群, 于是 $\left(1ij\right)^{-1}\left(1ik\right)=\left(1ji\right)\left(1ik\right)=\left(ikj\right)$. 因 $\left(ikj\right)=\left(ijk\right)^{-1}$, 故 $\left(ijk\right)$ 属于生成群.
 
-故所有 3-轮换都属于 $\left\langle\left(123\right),\left(124\right),\cdots,\left(12n\right)\right\rangle$, 从而 $A_n\subseteq\left\langle\left(123\right),\left(124\right),\cdots,\left(12n\right)\right\rangle$. 反之, 各生成元 $\left(12k\right)$ 都是 3-轮换, 是偶置换 (偶置换与奇置换, 交错群), 故属于 $A_n$, 反向包含成立. 因此 $A_n=\left\langle\left(123\right),\left(124\right),\cdots,\left(12n\right)\right\rangle$.
+故所有 3-轮换都属于 $\left\lang\left(123\right),\left(124\right),\cdots,\left(12n\right)\right\rang$, 从而 $A_n\subseteq\left\lang\left(123\right),\left(124\right),\cdots,\left(12n\right)\right\rang$. 反之, 各生成元 $\left(12k\right)$ 都是 3-轮换, 是偶置换 (偶置换与奇置换, 交错群), 故属于 $A_n$, 反向包含成立. 因此 $A_n=\left\lang\left(123\right),\left(124\right),\cdots,\left(12n\right)\right\rang$.
 
 $\blacksquare$
 
