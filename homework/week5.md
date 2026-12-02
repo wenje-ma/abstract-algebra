@@ -2,11 +2,11 @@
 
 ## 1.10-12
 
-(弗拉蒂尼) 设 $N\triangleleft{}G$, $P$ 为 $N$ 的 Sylow 子群, 则 $G=N_{G}\left(P\right)N$.
+(弗拉蒂尼) 设 $N\triangleleft{}G$, $P$ 为 $N$ 的 Sylow 子群, 则 $G=N_{G}(P)N$.
 
 ## 1.10-15
 
-设 $p,q$ 都是素数, $p<{}q$, $p\nmid\left(q-1\right)$, 证明 $pq$ 阶群一定是循环群.
+设 $p,q$ 都是素数, $p<{}q$, $p\nmid(q-1)$, 证明 $pq$ 阶群一定是循环群.
 
 ## 1.10-20
 
@@ -14,17 +14,17 @@
 
 ## 2.1-3
 
-设集合 $R=\left\{a,b,c\right\}$, 在 $R$ 上定义加法和乘法. 若加法 $+$ 和乘法 $\cdot$ 的运算表分别为
+设集合 $R=\{a,b,c\}$, 在 $R$ 上定义加法和乘法. 若加法 $+$ 和乘法 $\cdot$ 的运算表分别为
 
 $$
-\begin{array}{c\left|ccc}
+\begin{array}{c|ccc}
 +&a&b&c\\\hline
 a&a&b&c\\
 b&b&c&a\\
 c&c&a&b
 \end{array}
 \quad
-\begin{array}{c\right|ccc}
+\begin{array}{c|ccc}
 \cdot&a&b&c\\\hline
 a&a&a&a\\
 b&a&a&a\\

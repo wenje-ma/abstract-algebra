@@ -2,7 +2,7 @@
 
 ## 3.1-12
 
-设 $M$ 为模, $M_1,M_2$ 是 $M$ 的子模, 试证明 $\left(M_1+M_2\right)/M_2\cong{}M_1/\left(M_1\cap{}M_2\right)$.
+设 $M$ 为模, $M_1,M_2$ 是 $M$ 的子模, 试证明 $(M_1+M_2)/M_2\cong{}M_1/(M_1\cap{}M_2)$.
 
 ## 3.1-13
 
@@ -10,11 +10,11 @@
 
 (1) $M=M_1+M_2+\cdots+M_s$;
 
-(2) 对任何 $2\le{}j\le{}s$, $M_j\cap\left(M_1+\cdots+M_{j-1}\right)=\left\{0\right\}$.
+(2) 对任何 $2\le{}j\le{}s$, $M_j\cap(M_1+\cdots+M_{j-1})=\{0\}$.
 
 ## 3.1-14
 
-试问将上题的条件 (2) 改为 $M_i\cap{}M_j=\left\{0\right\}$, $\forall{}i\ne{}j$, 结论还成立吗? 说明理由.
+试问将上题的条件 (2) 改为 $M_i\cap{}M_j=\{0\}$, $\forall{}i\ne{}j$, 结论还成立吗? 说明理由.
 
 ## 3.1-15
 

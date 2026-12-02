@@ -14,15 +14,15 @@
 
 ## 3.6-12
 
-(Weyl 定理) 试证明特征为零的代数闭域上两个 $n\times{}n$ 矩阵 $A,B$ 相似当且仅当对任何 $a\in{}F$ 及 $k\in\mathbb{N}$, $\left(aI_n-A\right)^k$ 与 $\left(aI_n-B\right)^k$ 具有相同的秩.
+(Weyl 定理) 试证明特征为零的代数闭域上两个 $n\times{}n$ 矩阵 $A,B$ 相似当且仅当对任何 $a\in{}F$ 及 $k\in\mathbb{N}$, $(aI_n-A)^k$ 与 $(aI_n-B)^k$ 具有相同的秩.
 
 ## 4.1-4
 
 求下列域扩张的次数:
 
-(1) $\left[\mathbb{Q}\left(\sqrt2+\sqrt3\right):\mathbb{Q}\right]$;
+(1) $[\mathbb{Q}(\sqrt2+\sqrt3):\mathbb{Q}]$;
 
-(2) $\left[\mathbb{Q}\left(\sqrt2+\sqrt3\right):\mathbb{Q}\left(\sqrt3\right)\right]$.
+(2) $[\mathbb{Q}(\sqrt2+\sqrt3):\mathbb{Q}(\sqrt3)]$.
 
 ## 4.1-10
 
@@ -30,4 +30,4 @@
 
 ## 4.1-11
 
-设 $E$ 是整环 $R$ 的分式域. 对任意 $R$ 的自同构 $\sigma$ 定义 $\overline\sigma\left(ab^{-1}\right)=\sigma\left(a\right)\left(\sigma\left(b\right)\right)^{-1}$. 证明: $\overline\sigma$ 是 $E$ 的自同构.
+设 $E$ 是整环 $R$ 的分式域. 对任意 $R$ 的自同构 $\sigma$ 定义 $\overline\sigma(ab^{-1})=\sigma(a)(\sigma(b))^{-1}$. 证明: $\overline\sigma$ 是 $E$ 的自同构.
