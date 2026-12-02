@@ -17,14 +17,14 @@
 设集合 $R=\{a,b,c\}$, 在 $R$ 上定义加法和乘法. 若加法 $+$ 和乘法 $\cdot$ 的运算表分别为
 
 $$
-\begin{array}{c\lvert{}ccc}
+\begin{array}{c\lv{}ccc}
 +&a&b&c\\\hline
 a&a&b&c\\
 b&b&c&a\\
 c&c&a&b
 \end{array}
 \quad
-\begin{array}{c\rvert{}ccc}
+\begin{array}{c\rv{}ccc}
 \cdot&a&b&c\\\hline
 a&a&a&a\\
 b&a&a&a\\
@@ -36,7 +36,7 @@ $$
 
 ## 2.1-5
 
-设 $R$ 为幺环, $e$ 为幺元, $a\in{}R$. 若存在 $m\in\mathbb{N}$ 使得 $a^{m}=0$, 则称 $a$ 为幂零元. 证明: 若 $a$ 为幂零元, 则 $e+a$ 为可逆元.
+设 $R$ 为幺环, $e$ 为幺元, $a\in{}R$. 若存在 $m\in\bb{N}$ 使得 $a^{m}=0$, 则称 $a$ 为幂零元. 证明: 若 $a$ 为幂零元, 则 $e+a$ 为可逆元.
 
 ## 2.1-15
 

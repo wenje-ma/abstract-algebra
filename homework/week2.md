@@ -14,11 +14,11 @@
 
 ## 1.4-7
 
-证明 $f(x)=\cos{}x+\sqrt{-1}\sin{}x$ 是 $(\mathbb{R},+)$ 到 $(\mathbb{C}^{*},\cdot)$ 的一个群同态, 并求 $\ker{}f$.
+证明 $f(x)=\cos{}x+\sqrt{-1}\sin{}x$ 是 $(\bb{R},+)$ 到 $(\bb{C}^{*},\cdot)$ 的一个群同态, 并求 $\ker{}f$.
 
 ## 1.4-8
 
-设 $G$ 和 $H$ 为群, $\varphi:G\to\mathrm{Aut}(H)$ 为群同态. 在集合 $\{(g,h)\mid{}g\in{}G,h\in{}H\}$ 中定义乘法为
+设 $G$ 和 $H$ 为群, $\varphi:G\to\rm{Aut}(H)$ 为群同态. 在集合 $\{(g,h)\mid{}g\in{}G,h\in{}H\}$ 中定义乘法为
 
 $$
 (g_{1},h_{1})(g_{2},h_{2})=(g_{1}g_{2},\varphi(g_{2}^{-1})(h_{1})h_{2}),
@@ -28,7 +28,7 @@ $$
 
 ## 1.5-3
 
-设 $(m,n)=1$. 证明: $\mathbb{Z}_m\times\mathbb{Z}_n\cong\mathbb{Z}_{mn}$.
+设 $(m,n)=1$. 证明: $\bb{Z}_m\times\bb{Z}_n\cong\bb{Z}_{mn}$.
 
 ## 1.5-15
 

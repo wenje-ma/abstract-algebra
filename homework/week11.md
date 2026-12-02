@@ -14,19 +14,19 @@
 
 ## 3.6-12
 
-(Weyl 定理) 试证明特征为零的代数闭域上两个 $n\times{}n$ 矩阵 $A,B$ 相似当且仅当对任何 $a\in{}F$ 及 $k\in\mathbb{N}$, $(aI_n-A)^k$ 与 $(aI_n-B)^k$ 具有相同的秩.
+(Weyl 定理) 试证明特征为零的代数闭域上两个 $n\times{}n$ 矩阵 $A,B$ 相似当且仅当对任何 $a\in{}F$ 及 $k\in\bb{N}$, $(aI_n-A)^k$ 与 $(aI_n-B)^k$ 具有相同的秩.
 
 ## 4.1-4
 
 求下列域扩张的次数:
 
-(1) $[\mathbb{Q}(\sqrt2+\sqrt3):\mathbb{Q}]$;
+(1) $[\bb{Q}(\sqrt2+\sqrt3):\bb{Q}]$;
 
-(2) $[\mathbb{Q}(\sqrt2+\sqrt3):\mathbb{Q}(\sqrt3)]$.
+(2) $[\bb{Q}(\sqrt2+\sqrt3):\bb{Q}(\sqrt3)]$.
 
 ## 4.1-10
 
-证明: $\mathbb{R}/\mathbb{Q}$ 是无限扩张.
+证明: $\bb{R}/\bb{Q}$ 是无限扩张.
 
 ## 4.1-11
 

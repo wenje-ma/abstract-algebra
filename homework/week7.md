@@ -6,7 +6,7 @@
 
 ## 2.4-8
 
-证明: 映射 $a+b\sqrt{-1}\mapsto{}a-b\sqrt{-1}$ 是环 $\mathbb{C}$ 的自同构.
+证明: 映射 $a+b\sqrt{-1}\mapsto{}a-b\sqrt{-1}$ 是环 $\bb{C}$ 的自同构.
 
 ## 2.4-19
 
@@ -29,11 +29,11 @@ $$
 (3) 令 $F=(R\times{}R^{*})/\sim$ 为等价类的集合, 将 $(a,b)$ 所在的类记为 $a/b$. 在 $F$ 上定义
 
 $$
-\frac{a}{b}+\frac{c}{d}=\frac{ad+bc}{bd},
+\fr{a}{b}+\fr{c}{d}=\fr{ad+bc}{bd},
 $$
 
 $$
-\frac{a}{b}\cdot\frac{c}{d}=\frac{ac}{bd}.
+\fr{a}{b}\cdot\fr{c}{d}=\fr{ac}{bd}.
 $$
 
 证明 $F$ 对于上述加法与乘法成为一个域;
@@ -44,7 +44,7 @@ $$
 
 ## 2.5-8
 
-设 $R=\mathbb{Z}[\sqrt{-5}]$.
+设 $R=\bb{Z}[\sqrt{-5}]$.
 
 (1) 试证明: 若 $a^{2}+5b^{2}=9$, 则 $a+b\sqrt{-5}$ 是不可约元素;
 
@@ -52,17 +52,17 @@ $$
 
 ## 2.5-10
 
-设 $R=\mathbb{Z}[\omega]$, 其中 $\omega=\frac{1+\sqrt{-3}}{2}$ (即 $\mathbb{Q}(\sqrt{-3})$ 的代数整数环).
+设 $R=\bb{Z}[\omega]$, 其中 $\omega=\fr{1+\sqrt{-3}}{2}$ (即 $\bb{Q}(\sqrt{-3})$ 的代数整数环).
 
 (1) 证明 $R$ 在数的加法和乘法下构成一个整环;
 
-(2) 证明 $R$ 的所有单位是 $\pm1$, $\frac{\pm1\pm\sqrt{-3}}{2}$;
+(2) 证明 $R$ 的所有单位是 $\pm1$, $\fr{\pm1\pm\sqrt{-3}}{2}$;
 
 (3) 证明在 $R$ 中 $2$ 与 $1+\sqrt{-3}$ 相伴.
 
 ## 2.5-15
 
-已知 $\mathbb{Q}[x,y]$ 在多项式加法和乘法下构成环, 证明: $x$ 与 $y$ 互素. 试问是否存在 $r(x,y),s(x,y)\in\mathbb{Q}[x,y]$ 使得 $r(x,y)x+s(x,y)y=1$?
+已知 $\bb{Q}[x,y]$ 在多项式加法和乘法下构成环, 证明: $x$ 与 $y$ 互素. 试问是否存在 $r(x,y),s(x,y)\in\bb{Q}[x,y]$ 使得 $r(x,y)x+s(x,y)y=1$?
 
 ## 2.6-13
 
