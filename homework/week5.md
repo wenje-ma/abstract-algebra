@@ -17,14 +17,14 @@
 设集合 $R=\{a,b,c\}$, 在 $R$ 上定义加法和乘法. 若加法 $+$ 和乘法 $\cdot$ 的运算表分别为
 
 $$
-\begin{array}{c|ccc}
+\begin{array}{c\left|ccc}
 +&a&b&c\\\hline
 a&a&b&c\\
 b&b&c&a\\
 c&c&a&b
 \end{array}
 \quad
-\begin{array}{c|ccc}
+\begin{array}{c\right|ccc}
 \cdot&a&b&c\\\hline
 a&a&a&a\\
 b&a&a&a\\

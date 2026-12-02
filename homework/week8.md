@@ -18,11 +18,11 @@
 
 (3) 证明 $R$ 不是 Euclid 环 (提示: 采用反证法. 如果 $(R,\delta)$ 是 Euclid 环, 取定 $m\in{}R$ 满足 $m\ne0,\pm1$, $\delta(m)=\min\{\delta(a)\mid{}a\ne0,a\ne\pm1\}$. 先用 $m$ 除 $2$, 由此可证明 $m=\pm2$ 或 $\pm3$, 再用 $m$ 除 $\omega$, 就可导出矛盾);
 
-(4) 设 $I$ 为 $R$ 的非零理想, 取 $b\in{}I$ 满足 $|b|\le|c|$ 对一切 $c\in{}I$, 其中 $|\cdot|$ 表示复数的模长. 试证明: 对任意 $a\in{}I$, 存在 $q\in{}R$ 使得 $a-qb\in{}I$ 且 $|a-qb|<|b|$;
+(4) 设 $I$ 为 $R$ 的非零理想, 取 $b\in{}I$ 满足 $\left|b\right|\le\left|c\right|$ 对一切 $c\in{}I$, 其中 $\left|\cdot\right|$ 表示复数的模长. 试证明: 对任意 $a\in{}I$, 存在 $q\in{}R$ 使得 $a-qb\in{}I$ 且 $\left|a-qb\right|<\left|b\right|$;
 
 (5) 证明: 当 $a/b=x+y\omega$ 的有理坐标 $y$ 远离 $\frac12$ 时, 存在整数 $m,n$ 使 $N(a/b-(m+n\omega))<1$;
 
-(6) 证明: 当 $y$ 接近 $\frac12$ 时, 利用 $2a\in{}I$ 及整数平移仍可得 $|a-qb|<|b|$;
+(6) 证明: 当 $y$ 接近 $\frac12$ 时, 利用 $2a\in{}I$ 及整数平移仍可得 $\left|a-qb\right|<\left|b\right|$;
 
 (7) 证明 $R$ 是主理想整环.
 

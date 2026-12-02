@@ -66,15 +66,15 @@ $$
 (Burnside 引理) 设群 $G$ 作用在集合 $X$ 上, 令 $t$ 表示 $X$ 在 $G$ 作用下的轨道的个数. 对任意 $g\in{}G$, $F(g)$ 表示 $X$ 在 $g$ 作用下不动点的个数, 即
 
 $$
-F(g)=|\{x\in{}X\mid{}gx=x\}|.
+F(g)=\left|\{x\in{}X\mid{}gx=x\}\right|.
 $$
 
 试证
 
 $$
-\sum_{g\in{}G}F(g)=t|G|.
+\sum_{g\in{}G}F(g)=t\left|G\right|.
 $$
 
 ## 1.10-10
 
-设 $|G|=pq$, 其中 $p,q$ 为不同的素数, 证明: $G$ 为可解群.
+设 $\left|G\right|=pq$, 其中 $p,q$ 为不同的素数, 证明: $G$ 为可解群.

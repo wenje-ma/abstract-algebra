@@ -22,9 +22,9 @@ $$
 T_{(A,\beta)}(\alpha)=A\alpha+\beta,\quad\forall\alpha\in\mathbb{R}^n.
 $$
 
-(1) 证明: 当 $|A|\ne0$ 时, $T_{(A,\beta)}$ 是双射;
+(1) 证明: 当 $\left|A\right|\ne0$ 时, $T_{(A,\beta)}$ 是双射;
 
-(2) 证明: $\mathrm{Aff}(n,\mathbb{R})=\{T_{(A,\beta)}\mid|A|\ne0\}$ 关于映射的复合构成群, 称为 $\mathbb{R}^n$ 的仿射变换群.
+(2) 证明: $\mathrm{Aff}(n,\mathbb{R})=\{T_{(A,\beta)}\mid\left|A\right|\ne0\}$ 关于映射的复合构成群, 称为 $\mathbb{R}^n$ 的仿射变换群.
 
 ## 1.1-20
 

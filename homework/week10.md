@@ -30,9 +30,9 @@
 
 ## 3.5-8
 
-(1) 设 $G=\mathbb{Z}_{p^e}$, $p$ 为素数, $e>0$. 记 $G$ 中元素 $g$ 的阶为 $o(g)$. 试证明: 若 $l\le{}e$, 则 $|\{g\in{}G\mid{}o(g)\mid{}p^l\}|=p^l$; 若 $l>e$, 则 $|\{g\in{}G\mid{}o(g)\mid{}p^l\}|=p^e$.
+(1) 设 $G=\mathbb{Z}_{p^e}$, $p$ 为素数, $e>0$. 记 $G$ 中元素 $g$ 的阶为 $o(g)$. 试证明: 若 $l\le{}e$, 则 $\left|\{g\in{}G\mid{}o(g)\mid{}p^l\}\right|=p^l$; 若 $l>e$, 则 $\left|\{g\in{}G\mid{}o(g)\mid{}p^l\}\right|=p^e$.
 
-(2) 设 $H_1,H_2,\cdots,H_s$ 为有限交换群, $q$ 为自然数, 令 $m_i=|\{h\in{}H_i\mid{}o(h)\mid{}q\}|$, $G=H_1\times{}H_2\times\cdots\times{}H_s$, 则 $|\{g\in{}G\mid{}o(g)\mid{}q\}|=m_1m_2\cdots{}m_s$.
+(2) 设 $H_1,H_2,\cdots,H_s$ 为有限交换群, $q$ 为自然数, 令 $m_i=\left|\{h\in{}H_i\mid{}o(h)\mid{}q\}\right|$, $G=H_1\times{}H_2\times\cdots\times{}H_s$, 则 $\left|\{g\in{}G\mid{}o(g)\mid{}q\}\right|=m_1m_2\cdots{}m_s$.
 
 (3) 试决定 $\mathbb{Z}_4\times\mathbb{Z}_8\times\mathbb{Z}_{16}$ 中有多少个元素的阶能整除 $4$.
 
