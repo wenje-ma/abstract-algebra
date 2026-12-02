@@ -36,7 +36,7 @@ $$
 
 ## 2.3-4
 
-在四元数体 $H$ 中定义一个元素 $\alpha\in{}H$ 的范数为 $N(\alpha)=\alpha\overline\alpha$. 试证明:
+在四元数体 $H$ 中定义一个元素 $\alpha\in{}H$ 的范数为 $N(\alpha)=\alpha\bar\alpha$. 试证明:
 
 (1) 对任何 $\alpha\in{}H$, $N(\alpha)\ge0$, 且 $N(\alpha)=0$ 当且仅当 $\alpha=0$;
 
@@ -50,7 +50,7 @@ $$
 
 (3) $N(\lambda\alpha)=\lambda^{2}N(\alpha)$, $\lambda\in\mathbb{R}$;
 
-(4) $N(\overline\alpha)=N(\alpha)$;
+(4) $N(\bar\alpha)=N(\alpha)$;
 
 (5) $N(\alpha\beta)=N(\alpha)N(\beta)$.
 

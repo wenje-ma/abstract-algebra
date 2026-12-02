@@ -30,4 +30,4 @@
 
 ## 4.1-11
 
-设 $E$ 是整环 $R$ 的分式域. 对任意 $R$ 的自同构 $\sigma$ 定义 $\overline\sigma(ab^{-1})=\sigma(a)(\sigma(b))^{-1}$. 证明: $\overline\sigma$ 是 $E$ 的自同构.
+设 $E$ 是整环 $R$ 的分式域. 对任意 $R$ 的自同构 $\sigma$ 定义 $\bar\sigma(ab^{-1})=\sigma(a)(\sigma(b))^{-1}$. 证明: $\bar\sigma$ 是 $E$ 的自同构.
