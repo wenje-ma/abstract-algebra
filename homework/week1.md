@@ -16,22 +16,22 @@ $$
 
 ## 1.1-16
 
-设 $A\in\bb{R}^{n\times{}n}$, $\beta\in\bb{R}^n$, 定义 $\bb{R}^n$ 上的变换 $T_{(A,\beta)}$ 为
+设 $A\in\mathbb{R}^{n\times{}n}$, $\beta\in\mathbb{R}^n$, 定义 $\mathbb{R}^n$ 上的变换 $T_{(A,\beta)}$ 为
 
 $$
-T_{(A,\beta)}(\alpha)=A\alpha+\beta,\quad\forall\alpha\in\bb{R}^n.
+T_{(A,\beta)}(\alpha)=A\alpha+\beta,\quad\forall\alpha\in\mathbb{R}^n.
 $$
 
-(1) 证明: 当 $\lv{}A\rv\ne0$ 时, $T_{(A,\beta)}$ 是双射;
+(1) 证明: 当 $\lvert{}A\rvert\ne0$ 时, $T_{(A,\beta)}$ 是双射;
 
-(2) 证明: $\rm{Aff}(n,\bb{R})=\{T_{(A,\beta)}\mid\lv{}A\rv\ne0\}$ 关于映射的复合构成群, 称为 $\bb{R}^n$ 的仿射变换群.
+(2) 证明: $\mathrm{Aff}(n,\mathbb{R})=\{T_{(A,\beta)}\mid\lvert{}A\rvert\ne0\}$ 关于映射的复合构成群, 称为 $\mathbb{R}^n$ 的仿射变换群.
 
 ## 1.1-20
 
-设 $S$ 是所有数论函数 (即 $\bb{N}^*\to\bb{C}$ 的映射) 的全体. 对 $f,g\in{}S$, 定义 Dirichlet 卷积为
+设 $S$ 是所有数论函数 (即 $\mathbb{N}^*\to\mathbb{C}$ 的映射) 的全体. 对 $f,g\in{}S$, 定义 Dirichlet 卷积为
 
 $$
-f*g(n)=\sum_{d\mid{}n}f(d)g(\fr{n}{d})=\sum_{ab=n}f(a)g(b).
+f*g(n)=\sum_{d\mid{}n}f(d)g(\frac{n}{d})=\sum_{ab=n}f(a)g(b).
 $$
 
 (1) 证明: $(S,*)$ 为一个交换幺半群;
@@ -40,15 +40,15 @@ $$
 
 (3) 称 $f$ 为积性函数, 如果 $(m,n)=1$ 时有 $f(mn)=f(m)f(n)$, 证明: 所有非零积性函数的全体在运算 $*$ 下构成一个 Abel 群;
 
-(4) 称 $f$ 为完全积性函数, 如果对任意 $m,n\in\bb{N}^*$ 有 $f(mn)=f(m)f(n)$, 所有非零完全积性函数的全体在运算 $*$ 下是否构成一个 Abel 群?
+(4) 称 $f$ 为完全积性函数, 如果对任意 $m,n\in\mathbb{N}^*$ 有 $f(mn)=f(m)f(n)$, 所有非零完全积性函数的全体在运算 $*$ 下是否构成一个 Abel 群?
 
 ## 1.2-13
 
-设 $SL(n,\bb{Z})$ 为元素均为整数且行列式为 $1$ 的 $n$ 阶方阵的全体.
+设 $SL(n,\mathbb{Z})$ 为元素均为整数且行列式为 $1$ 的 $n$ 阶方阵的全体.
 
-(1) 证明: $SL(n,\bb{Z})$ 是 $GL(n,\bb{R})$ 的子群;
+(1) 证明: $SL(n,\mathbb{Z})$ 是 $GL(n,\mathbb{R})$ 的子群;
 
-(2) 设 $S=\begin{bmatrix}0&-1\\1&0\end{bmatrix}$, $T=\begin{bmatrix}1&1\\0&1\end{bmatrix}$, $R=\begin{bmatrix}0&-1\\1&1\end{bmatrix}$, $U=\begin{bmatrix}1&0\\1&1\end{bmatrix}$, 证明: 其中任两个元素都是 $SL(2,\bb{Z})$ 的生成元.
+(2) 设 $S=\begin{bmatrix}0&-1\\1&0\end{bmatrix}$, $T=\begin{bmatrix}1&1\\0&1\end{bmatrix}$, $R=\begin{bmatrix}0&-1\\1&1\end{bmatrix}$, $U=\begin{bmatrix}1&0\\1&1\end{bmatrix}$, 证明: 其中任两个元素都是 $SL(2,\mathbb{Z})$ 的生成元.
 
 ## 1.2-20
 

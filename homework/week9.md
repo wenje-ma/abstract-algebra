@@ -6,11 +6,11 @@
 
 ## 3.1-13
 
-设 $M$ 为模, $M_1,M_2,\cd,M_s$ 为 $M$ 的子模. 试证明 $M=M_1\oplus\cd\oplus{}M_s$ 当且仅当:
+设 $M$ 为模, $M_1,M_2,\cdots,M_s$ 为 $M$ 的子模. 试证明 $M=M_1\oplus\cdots\oplus{}M_s$ 当且仅当:
 
-(1) $M=M_1+M_2+\cd+M_s$;
+(1) $M=M_1+M_2+\cdots+M_s$;
 
-(2) 对任何 $2\le{}j\le{}s$, $M_j\cap(M_1+\cd+M_{j-1})=\{0\}$.
+(2) 对任何 $2\le{}j\le{}s$, $M_j\cap(M_1+\cdots+M_{j-1})=\{0\}$.
 
 ## 3.1-14
 
@@ -18,7 +18,7 @@
 
 ## 3.1-15
 
-设 $M$ 为模, $M_1,M_2,\cd,M_s$ 为 $M$ 的子模, 且 $M=M_1\oplus{}M_2\oplus\cd\oplus{}M_s$, 又 $N$ 是 $M$ 的子模, 且 $N=N_1\oplus{}N_2\oplus\cd\oplus{}N_s$, 其中 $N_i\subset{}M_i$, $i=1,2,\cd,s$. 试证明 $M/N\cong{}M_1/N_1\oplus{}M_2/N_2\oplus\cd\oplus{}M_s/N_s$.
+设 $M$ 为模, $M_1,M_2,\cdots,M_s$ 为 $M$ 的子模, 且 $M=M_1\oplus{}M_2\oplus\cdots\oplus{}M_s$, 又 $N$ 是 $M$ 的子模, 且 $N=N_1\oplus{}N_2\oplus\cdots\oplus{}N_s$, 其中 $N_i\subset{}M_i$, $i=1,2,\cdots,s$. 试证明 $M/N\cong{}M_1/N_1\oplus{}M_2/N_2\oplus\cdots\oplus{}M_s/N_s$.
 
 ## 3.3-6
 

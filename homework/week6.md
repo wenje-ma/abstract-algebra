@@ -21,10 +21,10 @@ $$
 设 $R$ 是交换环, $I$ 是 $R$ 的理想, 定义
 
 $$
-\sqrt{I}=\{a\in{}R\mid\exists\,n\in\bb{N},\;a^{n}\in{}I\}.
+\sqrt{I}=\{a\in{}R\mid\exists\,n\in\mathbb{N},\;a^{n}\in{}I\}.
 $$
 
-试证明 $\sqrt{I}$ 也是 $R$ 的理想, 称为理想 $I$ 的根基. 特别地, $R$ 中所有幂零元组成的集合 (即理想 $\{0\}$ 的根基) 构成 $R$ 的理想, 称为 $R$ 的幂零根基, 记为 $\rm{Rad}\,R$. 证明对任何 $R$ 的理想 $I$, 有 $\sqrt{\sqrt{I}}=\sqrt{I}$.
+试证明 $\sqrt{I}$ 也是 $R$ 的理想, 称为理想 $I$ 的根基. 特别地, $R$ 中所有幂零元组成的集合 (即理想 $\{0\}$ 的根基) 构成 $R$ 的理想, 称为 $R$ 的幂零根基, 记为 $\mathrm{Rad}\,R$. 证明对任何 $R$ 的理想 $I$, 有 $\sqrt{\sqrt{I}}=\sqrt{I}$.
 
 ## 2.2-13
 
@@ -48,7 +48,7 @@ $$
 
 且等号成立当且仅当 $\alpha,\beta$ 实线性相关;
 
-(3) $N(\lambda\alpha)=\lambda^{2}N(\alpha)$, $\lambda\in\bb{R}$;
+(3) $N(\lambda\alpha)=\lambda^{2}N(\alpha)$, $\lambda\in\mathbb{R}$;
 
 (4) $N(\bar\alpha)=N(\alpha)$;
 
@@ -59,7 +59,7 @@ $$
 试求出数域
 
 $$
-\bb{Q}[\sqrt{-1}]=\{a+b\sqrt{-1}\mid{}a,b\in\bb{Q}\}
+\mathbb{Q}[\sqrt{-1}]=\{a+b\sqrt{-1}\mid{}a,b\in\mathbb{Q}\}
 $$
 
 的所有自同构.
